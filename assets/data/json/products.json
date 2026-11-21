@@ -1,0 +1,88 @@
+[
+  {
+    "id": "prod_001",
+    "categoryId": "products",
+    "title": "Гарбузове насіння",
+    "image": "assets/images/menu/menu4.webp",
+    "translations": {
+      "uk": {
+        "name": "Гарбузове насіння",
+        "description": "Джерело рослинного білка, магнію, цинку та корисних ненасичених жирів.",
+        "health": "assets/data/md/uk/pumpkin_seeds.md"
+      },
+      "en": {
+        "name": "Pumpkin Seeds",
+        "description": "Rich source of plant protein, magnesium, zinc, and unsaturated fats.",
+        "health": "assets/data/md/en/pumpkin_seeds.md"
+      },
+      "pl": {
+        "name": "Pestki dyni",
+        "description": "Źródło białka roślinnego, magnezu, cynku oraz zdrowych tłuszczów.",
+        "health": "assets/data/md/pl/pumpkin_seeds.md"
+      },
+      "de": {
+        "name": "Kürbiskerne",
+        "description": "Quelle für pflanzliches Eiweiß, Magnesium, Zink und ungesättigte Fettsäuren.",
+        "health": "assets/data/md/de/pumpkin_seeds.md"
+      },
+      "fr": {
+        "name": "Graines de courge",
+        "description": "Source de protéines végétales, de magnésium, de zinc et de bons lipides.",
+        "health": "assets/data/md/fr/pumpkin_seeds.md"
+      },
+      "it": {
+        "name": "Semi di zucca",
+        "description": "Fonte di proteine vegetali, magnesio, zinco e grassi insaturi.",
+        "health": "assets/data/md/it/pumpkin_seeds.md"
+      },
+      "es": {
+        "name": "Semillas de calabaza",
+        "description": "Fuente de proteína vegetal, magnesio, zinc y grasas insaturadas.",
+        "health": "assets/data/md/es/pumpkin_seeds.md"
+      }
+    }
+  },
+  {
+    "id": "prod_002",
+    "categoryId": "products",
+    "title": "Вівсяні пластівці",
+    "image": "assets/images/menu/menu4.webp",
+    "translations": {
+      "uk": {
+        "name": "Вівсяні пластівці",
+        "description": "Містять розчинну клітковину бета-глюкан та забезпечують плавну енергію.",
+        "health": "assets/data/md/uk/rolled_oats.md"
+      },
+      "en": {
+        "name": "Rolled Oats",
+        "description": "Contain soluble beta-glucan fiber and provide steady energy.",
+        "health": "assets/data/md/en/rolled_oats.md"
+      },
+      "pl": {
+        "name": "Płatki owsiane",
+        "description": "Zawierają rozpuszczalny błonnik beta-glukan i dają równomierną energię.",
+        "health": "assets/data/md/pl/rolled_oats.md"
+      },
+      "de": {
+        "name": "Haferflocken",
+        "description": "Enthalten lösliche Beta-Glucan-Ballaststoffe und liefern gleichmäßige Energie.",
+        "health": "assets/data/md/de/rolled_oats.md"
+      },
+      "fr": {
+        "name": "Flocons d'avoine",
+        "description": "Riches en fibres solubles bêta-glucanes pour une énergie durable.",
+        "health": "assets/data/md/fr/rolled_oats.md"
+      },
+      "it": {
+        "name": "Fiocchi d'avena",
+        "description": "Ricchi di fibre solubili beta-glucani per un'energia graduale.",
+        "health": "assets/data/md/it/rolled_oats.md"
+      },
+      "es": {
+        "name": "Copos de avena",
+        "description": "Aportan fibra soluble betaglucano y energía sostenida.",
+        "health": "assets/data/md/es/rolled_oats.md"
+      }
+    }
+  }
+]

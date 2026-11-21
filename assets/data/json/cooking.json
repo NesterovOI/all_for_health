@@ -1,0 +1,88 @@
+[
+  {
+    "id": "cook_001",
+    "categoryId": "cooking",
+    "title": "Приготування на парі",
+    "image": "assets/images/menu/menu5.webp",
+    "translations": {
+      "uk": {
+        "name": "Приготування на парі",
+        "description": "Делікатна термічна обробка, що допомагає зберегти текстуру та частину вітамінів овочів.",
+        "health": "assets/data/md/uk/steaming.md"
+      },
+      "en": {
+        "name": "Steaming",
+        "description": "Gentle cooking method that helps preserve vegetable texture and water-soluble nutrients.",
+        "health": "assets/data/md/en/steaming.md"
+      },
+      "pl": {
+        "name": "Gotowanie na parze",
+        "description": "Delikatna metoda obróbki cieplnej pozwalająca zachować strukturę i wartości warzyw.",
+        "health": "assets/data/md/pl/steaming.md"
+      },
+      "de": {
+        "name": "Dämpfen",
+        "description": "Schonende Zubereitung, die Struktur und Nährstoffe von Gemüse gut erhält.",
+        "health": "assets/data/md/de/steaming.md"
+      },
+      "fr": {
+        "name": "Cuisson à la vapeur",
+        "description": "Méthode douce qui aide à préserver la texture et les nutriments des légumes.",
+        "health": "assets/data/md/fr/steaming.md"
+      },
+      "it": {
+        "name": "Cottura a vapore",
+        "description": "Metodo delicato che aiuta a preservare consistenza e nutrienti delle verdure.",
+        "health": "assets/data/md/it/steaming.md"
+      },
+      "es": {
+        "name": "Cocción al vapor",
+        "description": "Método suave que ayuda a conservar la textura y los nutrientes de las verduras.",
+        "health": "assets/data/md/es/steaming.md"
+      }
+    }
+  },
+  {
+    "id": "cook_002",
+    "categoryId": "cooking",
+    "title": "Запікання в духовці",
+    "image": "assets/images/menu/menu5.webp",
+    "translations": {
+      "uk": {
+        "name": "Запікання в духовці",
+        "description": "Зручний спосіб приготування овочів, риби та м'яса з мінімумом олії.",
+        "health": "assets/data/md/uk/baking.md"
+      },
+      "en": {
+        "name": "Oven Baking",
+        "description": "Practical way to prepare vegetables, fish, and lean meats with minimal oil.",
+        "health": "assets/data/md/en/baking.md"
+      },
+      "pl": {
+        "name": "Pieczenie w piekarniku",
+        "description": "Wygodny sposób przygotowania warzyw i mięsa przy użyciu niewielkiej ilości tłuszczu.",
+        "health": "assets/data/md/pl/baking.md"
+      },
+      "de": {
+        "name": "Backen im Ofen",
+        "description": "Praktische Zubereitung für Gemüse, Fisch und Fleisch mit wenig Öl.",
+        "health": "assets/data/md/de/baking.md"
+      },
+      "fr": {
+        "name": "Cuisson au four",
+        "description": "Façon pratique de cuisiner légumes et poissons avec peu de matière grasse.",
+        "health": "assets/data/md/fr/baking.md"
+      },
+      "it": {
+        "name": "Cottura al forno",
+        "description": "Metodo pratico per preparare verdure e secondi piatti con poco olio.",
+        "health": "assets/data/md/it/baking.md"
+      },
+      "es": {
+        "name": "Horneado",
+        "description": "Forma práctica de preparar verduras y platos principales con poco aceite.",
+        "health": "assets/data/md/es/baking.md"
+      }
+    }
+  }
+]

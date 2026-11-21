@@ -1,0 +1,88 @@
+[
+  {
+    "id": "recipe_001",
+    "categoryId": "recipes",
+    "title": "Трав'яний чай для сну",
+    "image": "assets/images/menu/menu1.webp",
+    "translations": {
+      "uk": {
+        "name": "Трав'яний чай для сну",
+        "description": "Теплий настій із ромашки, меліси та лаванди для розслаблення перед сном.",
+        "health": "assets/data/md/uk/sleep_tea.md"
+      },
+      "en": {
+        "name": "Herbal Sleep Tea",
+        "description": "Warm infusion of chamomile, lemon balm, and lavender to unwind before bed.",
+        "health": "assets/data/md/en/sleep_tea.md"
+      },
+      "pl": {
+        "name": "Ziołowa herbatka na sen",
+        "description": "Ciepły napar z rumianku, melisy i lawendy na wyciszenie przed snem.",
+        "health": "assets/data/md/pl/sleep_tea.md"
+      },
+      "de": {
+        "name": "Kräutertee für den Schlaf",
+        "description": "Warmer Aufguss aus Kamille, Melisse und Lavendel zur Entspannung am Abend.",
+        "health": "assets/data/md/de/sleep_tea.md"
+      },
+      "fr": {
+        "name": "Tisane pour le sommeil",
+        "description": "Infusion chaude de camomille, mélisse et lavande pour se détendre avant le coucher.",
+        "health": "assets/data/md/fr/sleep_tea.md"
+      },
+      "it": {
+        "name": "Tisana per dormire",
+        "description": "Infuso caldo di camomilla, melissa e lavanda per rilassarsi prima di dormire.",
+        "health": "assets/data/md/it/sleep_tea.md"
+      },
+      "es": {
+        "name": "Infusión para dormir",
+        "description": "Infusión tibia de manzanilla, melisa y lavanda para relajarse antes de dormir.",
+        "health": "assets/data/md/es/sleep_tea.md"
+      }
+    }
+  },
+  {
+    "id": "recipe_002",
+    "categoryId": "recipes",
+    "title": "Імбирно-лимонний напій",
+    "image": "assets/images/menu/menu1.webp",
+    "translations": {
+      "uk": {
+        "name": "Імбирно-лимонний напій",
+        "description": "Освіжаючий напій зі свіжого кореня імбиру, лимона та меду.",
+        "health": "assets/data/md/uk/ginger_lemon.md"
+      },
+      "en": {
+        "name": "Ginger Lemon Drink",
+        "description": "Refreshing drink made with fresh ginger root, lemon, and honey.",
+        "health": "assets/data/md/en/ginger_lemon.md"
+      },
+      "pl": {
+        "name": "Napój imbirowo-cytrynowy",
+        "description": "Rozgrzewający i orzeźwiający napój ze świeżego imbiru, cytryny i miodu.",
+        "health": "assets/data/md/pl/ginger_lemon.md"
+      },
+      "de": {
+        "name": "Ingwer-Zitronen-Getränk",
+        "description": "Erfrischendes Getränk aus frischem Ingwer, Zitrone und Honig.",
+        "health": "assets/data/md/de/ginger_lemon.md"
+      },
+      "fr": {
+        "name": "Boisson gingembre citron",
+        "description": "Boisson fraîche à base de gingembre frais, de citron et de miel.",
+        "health": "assets/data/md/fr/ginger_lemon.md"
+      },
+      "it": {
+        "name": "Bevanda zenzero e limone",
+        "description": "Bevanda fresca con radice di zenzero fresco, limone e miele.",
+        "health": "assets/data/md/it/ginger_lemon.md"
+      },
+      "es": {
+        "name": "Bebida de jengibre y limón",
+        "description": "Bebida refrescante con raíz de jengibre fresco, limón y miel.",
+        "health": "assets/data/md/es/ginger_lemon.md"
+      }
+    }
+  }
+]

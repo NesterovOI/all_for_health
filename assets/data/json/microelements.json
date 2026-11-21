@@ -1,0 +1,88 @@
+[
+  {
+    "id": "micro_001",
+    "categoryId": "microelements",
+    "title": "Магній",
+    "image": "assets/images/menu/menu3.webp",
+    "translations": {
+      "uk": {
+        "name": "Магній",
+        "description": "Бере участь у роботі нервової системи, м'язів та енергетичному обміні клітин.",
+        "health": "assets/data/md/uk/magnesium.md"
+      },
+      "en": {
+        "name": "Magnesium",
+        "description": "Supports nerve signaling, muscle function, and cellular energy production.",
+        "health": "assets/data/md/en/magnesium.md"
+      },
+      "pl": {
+        "name": "Magnez",
+        "description": "Wspiera układ nerwowy, pracę mięśni oraz metabolizm energetyczny.",
+        "health": "assets/data/md/pl/magnesium.md"
+      },
+      "de": {
+        "name": "Magnesium",
+        "description": "Unterstützt Nervenfunktion, Muskulatur und den Energiestoffwechsel.",
+        "health": "assets/data/md/de/magnesium.md"
+      },
+      "fr": {
+        "name": "Magnésium",
+        "description": "Participe au fonctionnement nerveux, musculaire et au métabolisme énergétique.",
+        "health": "assets/data/md/fr/magnesium.md"
+      },
+      "it": {
+        "name": "Magnesio",
+        "description": "Supporta il sistema nervoso, la funzione muscolare e il metabolismo energetico.",
+        "health": "assets/data/md/it/magnesium.md"
+      },
+      "es": {
+        "name": "Magnesio",
+        "description": "Contribuye a la función nerviosa, muscular y al metabolismo energético.",
+        "health": "assets/data/md/es/magnesium.md"
+      }
+    }
+  },
+  {
+    "id": "micro_002",
+    "categoryId": "microelements",
+    "title": "Цинк",
+    "image": "assets/images/menu/menu3.webp",
+    "translations": {
+      "uk": {
+        "name": "Цинк",
+        "description": "Важливий для імунного захисту, загоєння тканин і синтезу білків.",
+        "health": "assets/data/md/uk/zinc.md"
+      },
+      "en": {
+        "name": "Zinc",
+        "description": "Essential for immune defense, tissue repair, and protein synthesis.",
+        "health": "assets/data/md/en/zinc.md"
+      },
+      "pl": {
+        "name": "Cynk",
+        "description": "Ważny dla odporności, regeneracji tkanek i syntezy białek.",
+        "health": "assets/data/md/pl/zinc.md"
+      },
+      "de": {
+        "name": "Zink",
+        "description": "Wichtig für die Immunabwehr, Geweberegeneration und Proteinsynthese.",
+        "health": "assets/data/md/de/zinc.md"
+      },
+      "fr": {
+        "name": "Zinc",
+        "description": "Essentiel aux défenses immunitaires, à la réparation tissulaire et aux protéines.",
+        "health": "assets/data/md/fr/zinc.md"
+      },
+      "it": {
+        "name": "Zinco",
+        "description": "Importante per le difese immunitarie, la riparazione dei tessuti e le proteine.",
+        "health": "assets/data/md/it/zinc.md"
+      },
+      "es": {
+        "name": "Zinc",
+        "description": "Esencial para la defensa inmunitaria, la reparación tisular y las proteínas.",
+        "health": "assets/data/md/es/zinc.md"
+      }
+    }
+  }
+]

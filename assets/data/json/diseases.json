@@ -1,0 +1,88 @@
+[
+  {
+    "id": "disease_001",
+    "categoryId": "diseases",
+    "title": "Сезонна алергія",
+    "image": "assets/images/menu/menu2.webp",
+    "translations": {
+      "uk": {
+        "name": "Сезонна алергія",
+        "description": "Реакція імунної системи на пилок рослин, яка супроводжується чханням та закладеністю носа.",
+        "health": "assets/data/md/uk/seasonal_allergy.md"
+      },
+      "en": {
+        "name": "Seasonal Allergy",
+        "description": "Immune response to pollen causing sneezing, congestion, and itchy eyes.",
+        "health": "assets/data/md/en/seasonal_allergy.md"
+      },
+      "pl": {
+        "name": "Alergia sezonowa",
+        "description": "Reakcja układu odpornościowego na pyłki roślin objawiająca się katarem i kichaniem.",
+        "health": "assets/data/md/pl/seasonal_allergy.md"
+      },
+      "de": {
+        "name": "Saisonale Allergie",
+        "description": "Reaktion des Immunsystems auf Pollen mit Niesen und verstopfter Nase.",
+        "health": "assets/data/md/de/seasonal_allergy.md"
+      },
+      "fr": {
+        "name": "Allergie saisonnière",
+        "description": "Réaction du système immunitaire au pollen entraînant éternuements et gêne nasale.",
+        "health": "assets/data/md/fr/seasonal_allergy.md"
+      },
+      "it": {
+        "name": "Allergia stagionale",
+        "description": "Risposta del sistema immunitario ai pollini con starnuti e congestione nasale.",
+        "health": "assets/data/md/it/seasonal_allergy.md"
+      },
+      "es": {
+        "name": "Alergia estacional",
+        "description": "Respuesta del sistema inmunitario al polen que provoca estornudos y congestión.",
+        "health": "assets/data/md/es/seasonal_allergy.md"
+      }
+    }
+  },
+  {
+    "id": "disease_002",
+    "categoryId": "diseases",
+    "title": "Порушення сну",
+    "image": "assets/images/menu/menu2.webp",
+    "translations": {
+      "uk": {
+        "name": "Порушення сну",
+        "description": "Труднощі із засинанням або часті нічні пробудження, що знижують денну енергію.",
+        "health": "assets/data/md/uk/sleep_disorders.md"
+      },
+      "en": {
+        "name": "Sleep Disturbances",
+        "description": "Difficulty falling asleep or frequent awakenings that reduce daytime energy.",
+        "health": "assets/data/md/en/sleep_disorders.md"
+      },
+      "pl": {
+        "name": "Zaburzenia snu",
+        "description": "Trudności z zasypianiem lub częste wybudzanie się obniżające koncentrację w dzień.",
+        "health": "assets/data/md/pl/sleep_disorders.md"
+      },
+      "de": {
+        "name": "Schlafstörungen",
+        "description": "Einschlafprobleme oder nächtliches Erwachen mit verminderter Tagesenergie.",
+        "health": "assets/data/md/de/sleep_disorders.md"
+      },
+      "fr": {
+        "name": "Troubles du sommeil",
+        "description": "Difficultés d'endormissement ou réveils nocturnes nuisant à l'énergie quotidienne.",
+        "health": "assets/data/md/fr/sleep_disorders.md"
+      },
+      "it": {
+        "name": "Disturbi del sonno",
+        "description": "Difficoltà ad addormentarsi o risvegli frequenti che riducono l'energia diurna.",
+        "health": "assets/data/md/it/sleep_disorders.md"
+      },
+      "es": {
+        "name": "Trastornos del sueño",
+        "description": "Dificultad para conciliar el sueño o despertares frecuentes que reducen la energía.",
+        "health": "assets/data/md/es/sleep_disorders.md"
+      }
+    }
+  }
+]

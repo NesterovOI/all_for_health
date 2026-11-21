@@ -6,16 +6,17 @@ import 'package:all_for_health/features/catalog/presentation/pages/catalog_page.
 import 'package:all_for_health/features/catalog/presentation/pages/save_catalog_page.dart';
 import 'package:all_for_health/features/setting/presentation/pages/setting_page.dart';
 import 'package:all_for_health/features/home/domain/entities/health_entity.dart';
+import 'package:all_for_health/core/theme/app_health_category_ids.dart';
 
 class AppRouter {
   static const String home = '/';
   static const String homeMenu = '/homeMenu';
-  static const String hospital = 'hospital';
-  static const String herbs = 'herbs';
-  static const String products = 'products';
-  static const String cooking = 'cooking';
-  static const String microelements = 'microelements';
-  static const String sport = 'sport';
+  static const String diseases = AppHealthCategoryIds.diseases;
+  static const String herbs = AppHealthCategoryIds.herbs;
+  static const String products = AppHealthCategoryIds.products;
+  static const String cooking = AppHealthCategoryIds.cooking;
+  static const String microelements = AppHealthCategoryIds.microelements;
+  static const String recipes = AppHealthCategoryIds.recipes;
   static const String homeDetails = '$homeMenu/homeDetails';
   static const String catalog = '/catalog';
   static const String saveCatalog = '$catalog/saveCatalog';

@@ -1,0 +1,89 @@
+[
+  {
+    "id": "herb_001",
+    "categoryId": "herbs",
+    "title": "Ромашка лікарська",
+    "image": "assets/images/menu/menu0.webp",
+    "translations": {
+      "uk": {
+        "name": "Ромашка лікарська",
+        "description": "Ромашка є однією з найпопулярніших лікарських рослин. Вона має протизапальні, заспокійливі та антисептичні властивості.",
+        "health": "assets/data/md/uk/chamomile.md",
+        "youTube": "https://www.youtube.com/watch?v=xgfzDqVxigs"
+      },
+      "en": {
+        "name": "Chamomile",
+        "description": "Chamomile is one of the most popular medicinal plants with anti-inflammatory and calming properties.",
+        "health": "assets/data/md/en/chamomile.md"
+      },
+      "pl": {
+        "name": "Rumianek",
+        "description": "Rumianek jest jedną z najpopularniejszych roślin leczniczych o działaniu przeciwzapalnym i uspokajającym.",
+        "health": "assets/data/md/pl/chamomile.md"
+      },
+      "de": {
+        "name": "Kamille",
+        "description": "Kamille gehört zu den beliebtesten Heilpflanzen mit entzündungshemmender und beruhigender Wirkung.",
+        "health": "assets/data/md/de/chamomile.md"
+      },
+      "fr": {
+        "name": "Camomille",
+        "description": "La camomille est une plante médicinale populaire aux propriétés anti-inflammatoires et apaisantes.",
+        "health": "assets/data/md/fr/chamomile.md"
+      },
+      "it": {
+        "name": "Camomilla",
+        "description": "La camomilla è una pianta medicinale diffusa con proprietà antinfiammatorie e calmanti.",
+        "health": "assets/data/md/it/chamomile.md"
+      },
+      "es": {
+        "name": "Manzanilla",
+        "description": "La manzanilla es una planta medicinal muy conocida por sus propiedades antiinflamatorias y calmantes.",
+        "health": "assets/data/md/es/chamomile.md"
+      }
+    }
+  },
+  {
+    "id": "herb_002",
+    "categoryId": "herbs",
+    "title": "М'ята перцева",
+    "image": "assets/images/menu/menu0.webp",
+    "translations": {
+      "uk": {
+        "name": "М'ята перцева",
+        "description": "Допомагає при спазмах, здутті та втомі завдяки ментолу й ефірним оліям.",
+        "health": "assets/data/md/uk/peppermint.md"
+      },
+      "en": {
+        "name": "Peppermint",
+        "description": "Supports digestion and relieves tension thanks to menthol and essential oils.",
+        "health": "assets/data/md/en/peppermint.md"
+      },
+      "pl": {
+        "name": "Mięta pieprzowa",
+        "description": "Wspomaga trawienie i łagodzi napięcie dzięki zawartości mentolu i olejków eterycznych.",
+        "health": "assets/data/md/pl/peppermint.md"
+      },
+      "de": {
+        "name": "Pfefferminze",
+        "description": "Unterstützt die Verdauung und wirkt beruhigend durch Menthol und ätherische Öle.",
+        "health": "assets/data/md/de/peppermint.md"
+      },
+      "fr": {
+        "name": "Menthe poivrée",
+        "description": "Favorise la digestion et apaise grâce au menthol et aux huiles essentielles.",
+        "health": "assets/data/md/fr/peppermint.md"
+      },
+      "it": {
+        "name": "Menta piperita",
+        "description": "Favorisce la digestione e dona sollievo grazie al mentolo e agli oli essenziali.",
+        "health": "assets/data/md/it/peppermint.md"
+      },
+      "es": {
+        "name": "Menta piperita",
+        "description": "Favorece la digestión y alivia el malestar gracias al mentol y los aceites esenciales.",
+        "health": "assets/data/md/es/peppermint.md"
+      }
+    }
+  }
+]
