@@ -2,86 +2,1700 @@
   {
     "id": "prod_001",
     "categoryId": "products",
-    "title": "Гарбузове насіння",
-    "image": "assets/images/menu/menu4.webp",
+    "title": "Avocado",
+    "image": "assets/images/products/avocado.webp",
     "translations": {
       "uk": {
-        "name": "Гарбузове насіння",
-        "description": "Джерело рослинного білка, магнію, цинку та корисних ненасичених жирів.",
-        "health": "assets/data/md/uk/pumpkin_seeds.md"
+        "name": "Авокадо",
+        "description": "Корисні властивості авокадо",
+        "health": "assets/data/md/uk/products/avocado.md",
+        "youTube": "https://youtu.be/5iuyItp1fb8"
       },
       "en": {
-        "name": "Pumpkin Seeds",
-        "description": "Rich source of plant protein, magnesium, zinc, and unsaturated fats.",
-        "health": "assets/data/md/en/pumpkin_seeds.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/avocado.md",
+        "youTube": ""
       },
       "pl": {
-        "name": "Pestki dyni",
-        "description": "Źródło białka roślinnego, magnezu, cynku oraz zdrowych tłuszczów.",
-        "health": "assets/data/md/pl/pumpkin_seeds.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/avocado.md",
+        "youTube": ""
       },
       "de": {
-        "name": "Kürbiskerne",
-        "description": "Quelle für pflanzliches Eiweiß, Magnesium, Zink und ungesättigte Fettsäuren.",
-        "health": "assets/data/md/de/pumpkin_seeds.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/avocado.md",
+        "youTube": ""
       },
       "fr": {
-        "name": "Graines de courge",
-        "description": "Source de protéines végétales, de magnésium, de zinc et de bons lipides.",
-        "health": "assets/data/md/fr/pumpkin_seeds.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/avocado.md",
+        "youTube": ""
       },
       "it": {
-        "name": "Semi di zucca",
-        "description": "Fonte di proteine vegetali, magnesio, zinco e grassi insaturi.",
-        "health": "assets/data/md/it/pumpkin_seeds.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/avocado.md",
+        "youTube": ""
       },
       "es": {
-        "name": "Semillas de calabaza",
-        "description": "Fuente de proteína vegetal, magnesio, zinc y grasas insaturadas.",
-        "health": "assets/data/md/es/pumpkin_seeds.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/avocado.md",
+        "youTube": ""
       }
     }
   },
   {
     "id": "prod_002",
     "categoryId": "products",
-    "title": "Вівсяні пластівці",
-    "image": "assets/images/menu/menu4.webp",
+    "title": "Арахіс",
+    "image": "assets/images/products/peanut.webp",
     "translations": {
       "uk": {
-        "name": "Вівсяні пластівці",
-        "description": "Містять розчинну клітковину бета-глюкан та забезпечують плавну енергію.",
-        "health": "assets/data/md/uk/rolled_oats.md"
+        "name": "Арахіс",
+        "description": "Корисні властивості арахісу.",
+        "health": "assets/data/md/uk/products/peanut.md",
+        "youTube": "https://youtu.be/LfyH7vhhBZE"
       },
       "en": {
-        "name": "Rolled Oats",
-        "description": "Contain soluble beta-glucan fiber and provide steady energy.",
-        "health": "assets/data/md/en/rolled_oats.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/peanut.md",
+        "youTube": ""
       },
       "pl": {
-        "name": "Płatki owsiane",
-        "description": "Zawierają rozpuszczalny błonnik beta-glukan i dają równomierną energię.",
-        "health": "assets/data/md/pl/rolled_oats.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/peanut.md",
+        "youTube": ""
       },
       "de": {
-        "name": "Haferflocken",
-        "description": "Enthalten lösliche Beta-Glucan-Ballaststoffe und liefern gleichmäßige Energie.",
-        "health": "assets/data/md/de/rolled_oats.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/peanut.md",
+        "youTube": ""
       },
       "fr": {
-        "name": "Flocons d'avoine",
-        "description": "Riches en fibres solubles bêta-glucanes pour une énergie durable.",
-        "health": "assets/data/md/fr/rolled_oats.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/peanut.md",
+        "youTube": ""
       },
       "it": {
-        "name": "Fiocchi d'avena",
-        "description": "Ricchi di fibre solubili beta-glucani per un'energia graduale.",
-        "health": "assets/data/md/it/rolled_oats.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/peanut.md",
+        "youTube": ""
       },
       "es": {
-        "name": "Copos de avena",
-        "description": "Aportan fibra soluble betaglucano y energía sostenida.",
-        "health": "assets/data/md/es/rolled_oats.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/peanut.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_003",
+    "categoryId": "products",
+    "title": "Банан",
+    "image": "assets/images/products/banane.webp",
+    "translations": {
+      "uk": {
+        "name": "Банан",
+        "description": "Корисні властивості арахісу.",
+        "health": "assets/data/md/uk/products/banane.md",
+        "youTube": "https://youtu.be/1K-3PNjgx2M"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/banane.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/banane.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/banane.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/banane.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/banane.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/banane.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_004",
+    "categoryId": "products",
+    "title": "Березовий сік",
+    "image": "assets/images/products/birch_sap.webp",
+    "translations": {
+      "uk": {
+        "name": "Березовий сік",
+        "description": "Корисні властивості безезового соку.",
+        "health": "assets/data/md/uk/products/birch_sap.md",
+        "youTube": "https://youtu.be/q-fYcNyyM-w"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/birch_sap.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/birch_sap.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/birch_sap.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/birch_sap.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/birch_sap.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/birch_sap.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_005",
+    "categoryId": "products",
+    "title": "Гарбуз",
+    "image": "assets/images/products/pumpkin.webp",
+    "translations": {
+      "uk": {
+        "name": "Гарбуз",
+        "description": "Гарбуз - цінний дієтичний продукт з лікувальними властивостями.",
+        "health": "assets/data/md/uk/products/pumpkin.md",
+        "youTube": "https://youtu.be/oV340sV2EV0"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/pumpkin.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/pumpkin.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/pumpkin.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/pumpkin.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/pumpkin.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/pumpkin.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_006",
+    "categoryId": "products",
+    "title": "Гарбузове насіння",
+    "image": "assets/images/products/pumpkin_seeds.webp",
+    "translations": {
+      "uk": {
+        "name": "Гарбузове насіння",
+        "description": "Гарбузове насіння корисне для організму багатсвом нутрієнтів.",
+        "health": "assets/data/md/uk/products/pumpkin_seeds.md",
+        "youTube": "https://youtu.be/IvRJRcHic-8"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/pumpkin_seeds.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/pumpkin_seeds.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/pumpkin_seeds.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/pumpkin_seeds.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/pumpkin_seeds.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/pumpkin_seeds.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_007",
+    "categoryId": "products",
+    "title": "Глід",
+    "image": "assets/images/products/hawthorn.webp",
+    "translations": {
+      "uk": {
+        "name": "Глід",
+        "description": "Глід — це дерево або чагарник з сімейства Рожевих",
+        "health": "assets/data/md/uk/products/hawthorn.md",
+        "youTube": "https://youtu.be/foPd4I0xlmk"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/hawthorn.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/hawthorn.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/hawthorn.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/hawthorn.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/hawthorn.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/hawthorn.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_008",
+    "categoryId": "products",
+    "title": "Граната",
+    "image": "assets/images/products/grenade.webp",
+    "translations": {
+      "uk": {
+        "name": "Граната",
+        "description": "Граната ще безвідходний фрукт, так як шкірка гранати покращує здоровʼя печінки.",
+        "health": "assets/data/md/uk/products/grenade.md",
+        "youTube": "https://youtu.be/9FTKxkqoSiw"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/grenade.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/grenade.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/grenade.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/grenade.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/grenade.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/grenade.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_009",
+    "categoryId": "products",
+    "title": "Грецький горіх",
+    "image": "assets/images/herbs/juglans_regia.webp",
+    "translations": {
+      "uk": {
+        "name": "Грецький горіх",
+        "description": "У сучасній та традиційній фітотерапії листя горіха волоського застосовують насамперед зовнішньо та в помірних дозах як м'який в'яжучий засіб, а ядра цінують як поживний компонент збалансованого раціону.",
+        "health": "assets/data/md/uk/herbs/juglans_regia.md",
+        "youTube": "https://youtu.be/Uzl_osLZa1A"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/juglans_regia.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/juglans_regia.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/juglans_regia.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/juglans_regia.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/juglans_regia.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/juglans_regia.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_010",
+    "categoryId": "products",
+    "title": "Імбир",
+    "image": "assets/images/products/ginger.webp",
+    "translations": {
+      "uk": {
+        "name": "Імбир",
+        "description": "Імбир стимолює роботу травної системи",
+        "health": "assets/data/md/uk/products/ginger.md",
+        "youTube": "https://youtu.be/_7mayULscG4"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/ginger.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/ginger.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/ginger.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/ginger.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/ginger.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/ginger.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_011",
+    "categoryId": "products",
+    "title": "Інжир",
+    "image": "assets/images/products/fig.webp",
+    "translations": {
+      "uk": {
+        "name": "Інжир",
+        "description": "Інжир — це мініатюрна вітамінно-мінеральнна батарейка, здатна зарядити організ здоров’ям.",
+        "health": "assets/data/md/uk/products/fig.md",
+        "youTube": "https://youtu.be/tjLIV9hFiPs"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/fig.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/fig.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/fig.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/fig.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/fig.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/fig.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_012",
+    "categoryId": "products",
+    "title": "Кава",
+    "image": "assets/images/products/coffe.webp",
+    "translations": {
+      "uk": {
+        "name": "Кава",
+        "description": "Кава на другому місці по продажах на світовому ринку після нафти.",
+        "health": "assets/data/md/uk/products/coffe.md",
+        "youTube": "https://youtu.be/Fg3IDEeuVgI"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/coffe.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/coffe.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/coffe.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/coffe.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/coffe.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/coffe.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_013",
+    "categoryId": "products",
+    "title": "Камбуча",
+    "image": "assets/images/products/kombucha.webp",
+    "translations": {
+      "uk": {
+        "name": "Камбуча",
+        "description": "Камбуча — це ферментований чайний напій, який виготовляється шляхом бродіння чаю і цукру за допомогою симбіотичної культури бактерій і дріжджів.",
+        "health": "assets/data/md/uk/products/kombucha.md",
+        "youTube": "https://youtu.be/pPSemmsazPE"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/kombucha.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/kombucha.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/kombucha.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/kombucha.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/kombucha.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/kombucha.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_014",
+    "categoryId": "products",
+    "title": "Білокачанна капуста",
+    "image": "assets/images/products/cabbage.webp",
+    "translations": {
+      "uk": {
+        "name": "Білокачанна капуста",
+        "description": "Білокачанна капуста — це надзвичайно корисний овоч",
+        "health": "assets/data/md/uk/products/cabbage.md",
+        "youTube": "https://youtu.be/-_M-IpoqcsA"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/cabbage.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/cabbage.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/cabbage.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/cabbage.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/cabbage.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/cabbage.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_015",
+    "categoryId": "products",
+    "title": "Кизил",
+    "image": "assets/images/products/dogwood.webp",
+    "translations": {
+      "uk": {
+        "name": "Кизил",
+        "description": "Кизил для здоровʼя",
+        "health": "assets/data/md/uk/products/dogwood.md",
+        "youTube": "https://youtu.be/EuuBhhUK7g0"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/dogwood.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/dogwood.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/dogwood.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/dogwood.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/dogwood.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/dogwood.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_016",
+    "categoryId": "products",
+    "title": "Ківі",
+    "image": "assets/images/products/kiwi.webp",
+    "translations": {
+      "uk": {
+        "name": "Ківі",
+        "description": "",
+        "health": "assets/data/md/uk/products/kiwi.md",
+        "youTube": "https://youtu.be/7K8wXc4JsEY"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/kiwi.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/kiwi.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/kiwi.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/kiwi.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/kiwi.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/kiwi.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_017",
+    "categoryId": "products",
+    "title": "Курага",
+    "image": "assets/images/products/dried_apricots.webp",
+    "translations": {
+      "uk": {
+        "name": "Курага",
+        "description": "Курага — це чудова заміна солодощам.",
+        "health": "assets/data/md/uk/products/dried_apricots.md",
+        "youTube": "https://youtu.be/xGhFsNtEfzo"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/dried_apricots.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/dried_apricots.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/dried_apricots.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/dried_apricots.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/dried_apricots.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/dried_apricots.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_018",
+    "categoryId": "products",
+    "title": "Лимон",
+    "image": "assets/images/products/lemon.webp",
+    "translations": {
+      "uk": {
+        "name": "Лимон",
+        "description": "Лимон прибув до нас із субтропічних країн.",
+        "health": "assets/data/md/uk/products/lemon.md",
+        "youTube": "https://youtu.be/wVvBY8Wix48"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/lemon.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/lemon.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/lemon.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/lemon.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/lemon.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/lemon.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_019",
+    "categoryId": "products",
+    "title": "Мед",
+    "image": "assets/images/products/honey.webp",
+    "translations": {
+      "uk": {
+        "name": "Мед",
+        "description": "Мед — незрівняний за харчовими та цілющими властивостями продукт.",
+        "health": "assets/data/md/uk/products/honey.md",
+        "youTube": "https://youtu.be/H0a6kyH3jb4"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/honey.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/honey.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/honey.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/honey.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/honey.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/honey.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_020",
+    "categoryId": "products",
+    "title": "Мигдаль",
+    "image": "assets/images/products/almond.webp",
+    "translations": {
+      "uk": {
+        "name": "Мигдаль",
+        "description": "Дієтологи вражені багатсвом користі в мигдалевому горіхі.",
+        "health": "assets/data/md/uk/products/almond.md",
+        "youTube": "https://youtu.be/a-tgPFNeZ5E"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/almond.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/almond.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/almond.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/almond.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/almond.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/almond.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_021",
+    "categoryId": "products",
+    "title": "Молоко",
+    "image": "assets/images/products/milk.webp",
+    "translations": {
+      "uk": {
+        "name": "Молоко",
+        "description": "Молоко – це справжній коктейль корисних речовин.",
+        "health": "assets/data/md/uk/products/milk.md",
+        "youTube": "https://youtu.be/z_HSXev_Pck"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/milk.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/milk.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/milk.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/milk.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/milk.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/milk.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_022",
+    "categoryId": "products",
+    "title": "Морська капуста",
+    "image": "assets/images/products/seaweed.webp",
+    "translations": {
+      "uk": {
+        "name": "Морська капуста",
+        "description": "Морська капуста дуже багата на йод",
+        "health": "assets/data/md/uk/products/seaweed.md",
+        "youTube": "https://youtu.be/har6DxLd0Cg"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/seaweed.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/seaweed.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/seaweed.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/seaweed.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/seaweed.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/seaweed.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_023",
+    "categoryId": "products",
+    "title": "Перепелині яйця",
+    "image": "assets/images/products/quail_eggs.webp",
+    "translations": {
+      "uk": {
+        "name": "Перепелині яйця",
+        "description": "Перепелині яйця – це справжній вітамінний коктейль.",
+        "health": "assets/data/md/uk/products/quail_eggs.md",
+        "youTube": "https://youtu.be/b_o7eVWxFZc"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/quail_eggs.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/quail_eggs.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/quail_eggs.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/quail_eggs.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/quail_eggs.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/quail_eggs.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_024",
+    "categoryId": "products",
+    "title": "Мідії",
+    "image": "assets/images/products/mussels.webp",
+    "translations": {
+      "uk": {
+        "name": "Мідії",
+        "description": "Мідії їх користь",
+        "health": "assets/data/md/uk/products/mussels.md",
+        "youTube": "https://youtu.be/yFsMGJigZXg"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/mussels.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/mussels.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/mussels.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/mussels.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/mussels.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/mussels.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_025",
+    "categoryId": "products",
+    "title": "Помело",
+    "image": "assets/images/products/broom.webp",
+    "translations": {
+      "uk": {
+        "name": "Помело",
+        "description": "Помело — вічно зелене дерево роду цитрусових.",
+        "health": "assets/data/md/uk/products/broom.md",
+        "youTube": "https://youtu.be/Xo6735VeuUs"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/broom.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/broom.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/broom.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/broom.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/broom.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/broom.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_026",
+    "categoryId": "products",
+    "title": "Редіска",
+    "image": "assets/images/products/radish.webp",
+    "translations": {
+      "uk": {
+        "name": "Редіска",
+        "description": "Редис — це овоч який появляється один із сперших на весні.",
+        "health": "assets/data/md/uk/products/radish.md",
+        "youTube": "https://youtu.be/OzAuUqwZFuQ"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/radish.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/radish.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/radish.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/radish.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/radish.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/radish.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_027",
+    "categoryId": "products",
+    "title": "Родзинки",
+    "image": "assets/images/products/radish.webp",
+    "translations": {
+      "uk": {
+        "name": "Родзинки",
+        "description": "Родзинки — це чудова заміна солодощам, прекрасний перекус та чудове доповнення до страв.",
+        "health": "assets/data/md/uk/products/radish.md",
+        "youTube": "https://youtu.be/9uMESRnDlQA"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/radish.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/radish.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/radish.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/radish.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/radish.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/radish.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_028",
+    "categoryId": "products",
+    "title": "Фісташки",
+    "image": "assets/images/products/pistachios.webp",
+    "translations": {
+      "uk": {
+        "name": "Фісташки",
+        "description": "Фісташки ростуть на невисокому дереві",
+        "health": "assets/data/md/uk/products/pistachios.md",
+        "youTube": "https://youtu.be/UhT3vlhIR18"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/pistachios.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/pistachios.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/pistachios.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/pistachios.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/pistachios.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/pistachios.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_029",
+    "categoryId": "products",
+    "title": "Фундук",
+    "image": "assets/images/products/hazelnut.webp",
+    "translations": {
+      "uk": {
+        "name": "Фундук",
+        "description": "Фундуковий горіх ще називають лісовий горіх або ліщина.",
+        "health": "assets/data/md/uk/products/hazelnut.md",
+        "youTube": "https://youtu.be/sju4zck-A6o"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/hazelnut.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/hazelnut.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/hazelnut.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/hazelnut.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/hazelnut.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/hazelnut.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_030",
+    "categoryId": "products",
+    "title": "Хурма",
+    "image": "assets/images/products/persimmon.webp",
+    "translations": {
+      "uk": {
+        "name": "Хурма",
+        "description": "",
+        "health": "assets/data/md/uk/products/persimmon.md",
+        "youTube": "https://youtu.be/zkYfFGFfJtQ"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/persimmon.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/persimmon.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/persimmon.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/persimmon.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/persimmon.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/persimmon.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_030",
+    "categoryId": "products",
+    "title": "Хурма",
+    "image": "assets/images/products/persimmon.webp",
+    "translations": {
+      "uk": {
+        "name": "Хурма",
+        "description": "Хурма дуже корисна для здоровʼя",
+        "health": "assets/data/md/uk/products/persimmon.md",
+        "youTube": "https://youtu.be/zkYfFGFfJtQ"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/persimmon.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/persimmon.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/persimmon.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/persimmon.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/persimmon.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/persimmon.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_031",
+    "categoryId": "products",
+    "title": "Цибуля",
+    "image": "assets/images/products/onion.webp",
+    "translations": {
+      "uk": {
+        "name": "Цибуля",
+        "description": "В цибулі міститься велике джерело вітамінів та мінералів.",
+        "health": "assets/data/md/uk/products/onion.md",
+        "youTube": "https://youtu.be/fJ6JzmQNrTA"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/onion.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/onion.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/onion.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/onion.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/onion.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/onion.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_032",
+    "categoryId": "products",
+    "title": "Часник",
+    "image": "assets/images/products/garlic.webp",
+    "translations": {
+      "uk": {
+        "name": "Часник",
+        "description": "Часник — це не лише ароматна приправа, а й корисна продукція для здоров’я.",
+        "health": "assets/data/md/uk/products/garlic.md",
+        "youTube": "https://youtu.be/OmgOZb5KQQs"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/garlic.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/garlic.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/garlic.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/garlic.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/garlic.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/garlic.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_033",
+    "categoryId": "products",
+    "title": "Чорна бузина",
+    "image": "assets/images/products/black_elderberry.webp",
+    "translations": {
+      "uk": {
+        "name": "Чорна бузина",
+        "description": "Чорна бузина для здоровʼя",
+        "health": "assets/data/md/uk/products/black_elderberry.md",
+        "youTube": "https://youtu.be/ynNkVapMzOY"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/black_elderberry.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/black_elderberry.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/black_elderberry.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/black_elderberry.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/black_elderberry.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/black_elderberry.md",
+        "youTube": ""
       }
     }
   }

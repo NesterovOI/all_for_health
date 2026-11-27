@@ -2,87 +2,2668 @@
   {
     "id": "herb_001",
     "categoryId": "herbs",
-    "title": "Ромашка лікарська",
-    "image": "assets/images/menu/menu0.webp",
+    "title": "Acorus_calamus",
+    "image": "assets/images/herbs/acorus_calamus.webp",
     "translations": {
       "uk": {
-        "name": "Ромашка лікарська",
-        "description": "Ромашка є однією з найпопулярніших лікарських рослин. Вона має протизапальні, заспокійливі та антисептичні властивості.",
-        "health": "assets/data/md/uk/chamomile.md",
-        "youTube": "https://www.youtube.com/watch?v=xgfzDqVxigs"
+        "name": "Аїр тростинний",
+        "description": "Використовують для: покращення апетиту, підтримки травлення, полегшення відчуття важкості в шлунку, догляду за ротовою порожниною, приготування ароматичних настоїв і відварів",
+        "health": "assets/data/md/uk/herbs/acorus_calamus.md",
+        "youTube": ""
       },
       "en": {
-        "name": "Chamomile",
-        "description": "Chamomile is one of the most popular medicinal plants with anti-inflammatory and calming properties.",
-        "health": "assets/data/md/en/chamomile.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/acorus_calamus.md"
       },
       "pl": {
-        "name": "Rumianek",
-        "description": "Rumianek jest jedną z najpopularniejszych roślin leczniczych o działaniu przeciwzapalnym i uspokajającym.",
-        "health": "assets/data/md/pl/chamomile.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/acorus_calamus.md"
       },
       "de": {
-        "name": "Kamille",
-        "description": "Kamille gehört zu den beliebtesten Heilpflanzen mit entzündungshemmender und beruhigender Wirkung.",
-        "health": "assets/data/md/de/chamomile.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/acorus_calamus.md"
       },
       "fr": {
-        "name": "Camomille",
-        "description": "La camomille est une plante médicinale populaire aux propriétés anti-inflammatoires et apaisantes.",
-        "health": "assets/data/md/fr/chamomile.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/acorus_calamus.md"
       },
       "it": {
-        "name": "Camomilla",
-        "description": "La camomilla è una pianta medicinale diffusa con proprietà antinfiammatorie e calmanti.",
-        "health": "assets/data/md/it/chamomile.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/acorus_calamus.md"
       },
       "es": {
-        "name": "Manzanilla",
-        "description": "La manzanilla es una planta medicinal muy conocida por sus propiedades antiinflamatorias y calmantes.",
-        "health": "assets/data/md/es/chamomile.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/acorus_calamus.md"
       }
     }
   },
   {
     "id": "herb_002",
     "categoryId": "herbs",
-    "title": "М'ята перцева",
-    "image": "assets/images/menu/menu0.webp",
+    "title": "Aegopodium_podagraria",
+    "image": "assets/images/herbs/aegopodium_podagraria.webp",
     "translations": {
       "uk": {
-        "name": "М'ята перцева",
-        "description": "Допомагає при спазмах, здутті та втомі завдяки ментолу й ефірним оліям.",
-        "health": "assets/data/md/uk/peppermint.md"
+        "name": "Яглиця звичайна",
+        "description": "Використовують при: подагрі, ревматизмі, радикуліті, захворюваннях сечовидільної системи, запальних процесах, загоєння шкіри.",
+        "health": "assets/data/md/uk/herbs/aegopodium_podagraria.md"
       },
       "en": {
-        "name": "Peppermint",
-        "description": "Supports digestion and relieves tension thanks to menthol and essential oils.",
-        "health": "assets/data/md/en/peppermint.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/aegopodium_podagraria.md"
       },
       "pl": {
-        "name": "Mięta pieprzowa",
-        "description": "Wspomaga trawienie i łagodzi napięcie dzięki zawartości mentolu i olejków eterycznych.",
-        "health": "assets/data/md/pl/peppermint.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/aegopodium_podagraria.md"
       },
       "de": {
-        "name": "Pfefferminze",
-        "description": "Unterstützt die Verdauung und wirkt beruhigend durch Menthol und ätherische Öle.",
-        "health": "assets/data/md/de/peppermint.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/aegopodium_podagraria.md"
       },
       "fr": {
-        "name": "Menthe poivrée",
-        "description": "Favorise la digestion et apaise grâce au menthol et aux huiles essentielles.",
-        "health": "assets/data/md/fr/peppermint.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/aegopodium_podagraria.md"
       },
       "it": {
-        "name": "Menta piperita",
-        "description": "Favorisce la digestione e dona sollievo grazie al mentolo e agli oli essenziali.",
-        "health": "assets/data/md/it/peppermint.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/aegopodium_podagraria.md"
       },
       "es": {
         "name": "Menta piperita",
-        "description": "Favorece la digestión y alivia el malestar gracias al mentol y los aceites esenciales.",
-        "health": "assets/data/md/es/peppermint.md"
+        "description": "",
+        "health": "assets/data/md/es/herbs/aegopodium_podagraria.md"
+      }
+    }
+  },
+  {
+    "id": "herb_003",
+    "categoryId": "herbs",
+    "title": "Alchemilla_vulgaris",
+    "image": "assets/images/herbs/alchemilla_vulgaris.webp",
+    "translations": {
+      "uk": {
+        "name": "Приворотень звичайний",
+        "description": "Використовують при: подагрі, ревматизмі, радикуліті, захворюваннях сечовидільної системи, запальних процесах, загоєння шкіри.",
+        "health": "assets/data/md/uk/herbs/alchemilla_vulgaris.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/alchemilla_vulgaris.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/alchemilla_vulgaris.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/alchemilla_vulgaris.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/alchemilla_vulgaris.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/alchemilla_vulgaris.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/alchemilla_vulgaris.md"
+      }
+    }
+  },
+  {
+    "id": "herb_004",
+    "categoryId": "herbs",
+    "title": "Althaea_officinalis",
+    "image": "assets/images/herbs/althaea_officinalis.webp",
+    "translations": {
+      "uk": {
+        "name": "Алтея лікарська",
+        "description": "Використовують при: сухому кашлі, запалені горла, подразнені дихальних шляхів, дизкомфорті у шлунку, подразнені слизової оболонки травної системи",
+        "health": "assets/data/md/uk/herbs/althaea_officinalis.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/althaea_officinalis.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/althaea_officinalis.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/althaea_officinalis.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/althaea_officinalis.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/althaea_officinalis.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/althaea_officinalis.md"
+      }
+    }
+  },
+  {
+    "id": "herb_005",
+    "categoryId": "herbs",
+    "title": "Angelica_archangelica",
+    "image": "assets/images/herbs/angelica_archangelica.webp",
+    "translations": {
+      "uk": {
+        "name": "Дягель лікарський",
+        "description": "Використовують при: здутті живота, спазмах травного тракту, відчутті переповнення шлунка, бронхіті.",
+        "health": "assets/data/md/uk/herbs/angelica_archangelica.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/angelica_archangelica.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/angelica_archangelica.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/angelica_archangelica.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/angelica_archangelica.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/angelica_archangelica.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/angelica_archangelica.md"
+      }
+    }
+  },
+  {
+    "id": "herb_006",
+    "categoryId": "herbs",
+    "title": "Angelica_sylvestris",
+    "image": "assets/images/herbs/angelica_sylvestris.webp",
+    "translations": {
+      "uk": {
+        "name": "Дудник лісовий",
+        "description": "Використовують при: розладах травлення, здутті живота, застудних захворюваннях, кашлі, ревматичних скаргах, шкірних проблемах.",
+        "health": "assets/data/md/uk/herbs/angelica_sylvestris.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/angelica_sylvestris.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/angelica_sylvestris.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/angelica_sylvestris.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/angelica_sylvestris.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/angelica_sylvestris.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/angelica_sylvestris.md"
+      }
+    }
+  },
+  {
+    "id": "herb_007",
+    "categoryId": "herbs",
+    "title": "Arctium_lappa",
+    "image": "assets/images/herbs/arctium_lappa.webp",
+    "translations": {
+      "uk": {
+        "name": "Лопух великий",
+        "description": "У народній медицині різних країн використовували корінь, листки та плоди лопуха.",
+        "health": "assets/data/md/uk/herbs/arctium_lappa.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/arctium_lappa.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/arctium_lappa.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/arctium_lappa.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/arctium_lappa.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/arctium_lappa.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/arctium_lappa.md"
+      }
+    }
+  },
+  {
+    "id": "herb_008",
+    "categoryId": "herbs",
+    "title": "Artemisia_absinthium",
+    "image": "assets/images/herbs/artemisia_absinthium.webp",
+    "translations": {
+      "uk": {
+        "name": "Полин гіркий",
+        "description": "У традиційній медицині полин гіркий використовували переважно для підтримки роботи травної системи.",
+        "health": "assets/data/md/uk/herbs/artemisia_absinthium.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/artemisia_absinthium.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/artemisia_absinthium.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/artemisia_absinthium.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/artemisia_absinthium.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/artemisia_absinthium.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/artemisia_absinthium.md"
+      }
+    }
+  },
+  {
+    "id": "herb_009",
+    "categoryId": "herbs",
+    "title": "Artemisia_vulgaris",
+    "image": "assets/images/herbs/artemisia_vulgaris.webp",
+    "translations": {
+      "uk": {
+        "name": "Полин звичайний",
+        "description": "У народній і традиційній медицині полин звичайний застосовували переважно для підтримки травлення та загального тонусу.",
+        "health": "assets/data/md/uk/herbs/artemisia_vulgaris.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/artemisia_vulgaris.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/artemisia_vulgaris.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/artemisia_vulgaris.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/artemisia_vulgaris.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/artemisia_vulgaris.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/artemisia_vulgaris.md"
+      }
+    }
+  },
+  {
+    "id": "herb_010",
+    "categoryId": "herbs",
+    "title": "Asarum_europaeum",
+    "image": "assets/images/herbs/asarum_europaeum.webp",
+    "translations": {
+      "uk": {
+        "name": "Копитняк європейський",
+        "description": "У минулому копитняк європейський активно застосовували в народній медицині, а в деяких давніх травниках — навіть як блювотний, відхаркувальний, сечогінний чи жовчогінний засіб.",
+        "health": "assets/data/md/uk/herbs/asarum_europaeum.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/asarum_europaeum.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/asarum_europaeum.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/asarum_europaeum.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/asarum_europaeum.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/asarum_europaeum.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/asarum_europaeum.md"
+      }
+    }
+  },
+  {
+    "id": "herb_011",
+    "categoryId": "herbs",
+    "title": "Calendula",
+    "image": "assets/images/herbs/calendula.webp",
+    "translations": {
+      "uk": {
+        "name": "Календула",
+        "description": "Календула — це надзвичайно корисна рослина яку потрібно використовути від великої кількості захворювань.",
+        "health": "assets/data/md/uk/herbs/calendula.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/calendula.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/calendula.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/calendula.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/calendula.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/calendula.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/calendula.md"
+      }
+    }
+  },
+  {
+    "id": "herb_012",
+    "categoryId": "herbs",
+    "title": "Carum carvi",
+    "image": "assets/images/herbs/carum_carvi.webp",
+    "translations": {
+      "uk": {
+        "name": "Кмин звичайний",
+        "description": "Кмин звичайний має тривалу історію використання і є однією з класичних рослин для підтримки роботи шлунково-кишкового тракту.",
+        "health": "assets/data/md/uk/herbs/carum_carvi.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/carum_carvi.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/carum_carvi.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/carum_carvi.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/carum_carvi.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/carum_carvi.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/carum_carvi.md"
+      }
+    }
+  },
+  {
+    "id": "herb_013",
+    "categoryId": "herbs",
+    "title": "Celandine",
+    "image": "assets/images/menu/celandine.webp",
+    "translations": {
+      "uk": {
+        "name": "Чистотіл",
+        "description": "Чистотіл — це надзвичайно корисна рослина яку потрібно використовути від великої кількості захворювань: в онкології, в косметології, в урології, в гінекології, при туберкульозі.",
+        "health": "assets/data/md/uk/herbs/celandine.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/celandine.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/celandine.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/celandine.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/celandine.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/celandine.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/celandine.md"
+      }
+    }
+  },
+  {
+    "id": "herb_014",
+    "categoryId": "herbs",
+    "title": "Centaurea benedicta",
+    "image": "assets/images/herbs/centaurea_benedicta.webp",
+    "translations": {
+      "uk": {
+        "name": "Хрестовий корінь бенедиктинський",
+        "description": "У європейській фітотерапії бенедиктинський будяк належить до класичних гірких засобів (Amara), які застосовують для стимуляції травлення.",
+        "health": "assets/data/md/uk/herbs/centaurea_benedicta.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/centaurea_benedicta.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/centaurea_benedicta.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/centaurea_benedicta.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/centaurea_benedicta.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/centaurea_benedicta.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/centaurea_benedicta.md"
+      }
+    }
+  },
+  {
+    "id": "herb_015",
+    "categoryId": "herbs",
+    "title": "Centaurium erythraea rafn",
+    "image": "assets/images/herbs/centaurium_erythraea_rafn.webp",
+    "translations": {
+      "uk": {
+        "name": "Золототисячник звичайний",
+        "description": "У науковій і традиційній фітотерапії золототисячник звичайний цінують як надійний засіб для м'якої стимуляції функцій травної системи.",
+        "health": "assets/data/md/uk/herbs/centaurium_erythraea_rafn.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/centaurium_erythraea_rafn.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/centaurium_erythraea_rafn.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/centaurium_erythraea_rafn.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/centaurium_erythraea_rafn.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/centaurium_erythraea_rafn.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/centaurium_erythraea_rafn.md"
+      }
+    }
+  },
+  {
+    "id": "herb_016",
+    "categoryId": "herbs",
+    "title": "Chamaenerion angustifolium",
+    "image": "assets/images/herbs/chamaenerion_angustifolium.webp",
+    "translations": {
+      "uk": {
+        "name": "Хамерій вузьколистий",
+        "description": "У традиційній та народній медицині хамерій вузьколистий цінують як м'яку рослину з заспокійливим, обволікальним і легким в'яжучим впливом.",
+        "health": "assets/data/md/uk/herbs/chamaenerion_angustifolium.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/chamaenerion_angustifolium.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/chamaenerion_angustifolium.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/chamaenerion_angustifolium.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/chamaenerion_angustifolium.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/chamaenerion_angustifolium.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/chamaenerion_angustifolium.md"
+      }
+    }
+  },
+  {
+    "id": "herb_017",
+    "categoryId": "herbs",
+    "title": "Chamomile",
+    "image": "assets/images/herbs/chamomile.webp",
+    "translations": {
+      "uk": {
+        "name": "Ромашка лікарська",
+        "description": "Ромашка лікарська — досить поширена лікарська рослина, яка протягом багатьох років застсовується як в традиційній так і в народній медицині. ",
+        "health": "assets/data/md/uk/herbs/chamomile.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/chamomile.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/chamomile.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/chamomile.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/chamomile.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/chamomile.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/chamomile.md"
+      }
+    }
+  },
+  {
+    "id": "herb_018",
+    "categoryId": "herbs",
+    "title": "Chestnut",
+    "image": "assets/images/herbs/chestnut.webp",
+    "translations": {
+      "uk": {
+        "name": "Лікувальні властивості каштана",
+        "description": "Каштани — унікальний цінний продукт, що має в складі своїх плодів величезну кількість поживних елементів, корисних для людини.",
+        "health": "assets/data/md/uk/herbs/chestnut.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/chestnut.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/chestnut.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/chestnut.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/chestnut.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/chestnut.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/chestnut.md"
+      }
+    }
+  },
+  {
+    "id": "herb_019",
+    "categoryId": "herbs",
+    "title": "Cichorium_intybus",
+    "image": "assets/images/herbs/cichorium_intybus.webp",
+    "translations": {
+      "uk": {
+        "name": "Цикорій звичайний",
+        "description": "Широко використовується як популярний безкофеїновий замінник кави, кулінарний овоч.",
+        "health": "assets/data/md/uk/herbs/cichorium_intybus.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/cichorium_intybus.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/cichorium_intybus.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/cichorium_intybus.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/cichorium_intybus.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/cichorium_intybus.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/cichorium_intybus.md"
+      }
+    }
+  },
+  {
+    "id": "herb_020",
+    "categoryId": "herbs",
+    "title": "Coriandrum sativum",
+    "image": "assets/images/herbs/coriandrum_sativum.webp",
+    "translations": {
+      "uk": {
+        "name": "Коріандр посівний",
+        "description": "Широко використовується в кулінарії по всьому світу та в традиційній фітотерапії як м'який засіб для підтримки травлення й зменшення здуття живота.",
+        "health": "assets/data/md/uk/herbs/coriandrum_sativum.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/coriandrum_sativum.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/coriandrum_sativum.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/coriandrum_sativum.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/coriandrum_sativum.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/coriandrum_sativum.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/coriandrum_sativum.md"
+      }
+    }
+  },
+  {
+    "id": "herb_021",
+    "categoryId": "herbs",
+    "title": "Dandelion",
+    "image": "assets/images/herbs/dandelion.webp",
+    "translations": {
+      "uk": {
+        "name": "Кульбаба",
+        "description": "Кульбаба — це надзвичайно корисна рослина яку потрібно використовути від великої кількості захворювань.",
+        "health": "assets/data/md/uk/herbs/dandelion.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/dandelion.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/dandelion.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/dandelion.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/dandelion.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/dandelion.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/dandelion.md"
+      }
+    }
+  },
+  {
+    "id": "herb_022",
+    "categoryId": "herbs",
+    "title": "Ficaria verna",
+    "image": "assets/images/herbs/ficaria_verna.webp",
+    "translations": {
+      "uk": {
+        "name": "Пшінка весняна",
+        "description": "Пшінка весняна — багаторічна трав'яниста рослина родини Жовтецеві.",
+        "health": "assets/data/md/uk/herbs/ficaria_verna.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/ficaria_verna.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/ficaria_verna.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/ficaria_verna.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/ficaria_verna.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/ficaria_verna.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/ficaria_verna.md"
+      }
+    }
+  },
+  {
+    "id": "herb_023",
+    "categoryId": "herbs",
+    "title": "Foxglove",
+    "image": "assets/images/herbs/foxglove.webp",
+    "translations": {
+      "uk": {
+        "name": "Перстач гусячий",
+        "description": "В народі вважається в’яжучим засобом, очищаючим кров, ранозагоювальним і певною мірою болетамувальним.",
+        "health": "assets/data/md/uk/herbs/foxglove.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/foxglove.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/foxglove.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/foxglove.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/foxglove.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/foxglove.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/foxglove.md"
+      }
+    }
+  },
+  {
+    "id": "herb_024",
+    "categoryId": "herbs",
+    "title": "Fragaria vesca",
+    "image": "assets/images/herbs/fragaria_vesca.webp",
+    "translations": {
+      "uk": {
+        "name": "Суниці лісові",
+        "description": "У народній і традиційній фітотерапії частіше використовують настій листя суниць лісових, а ягоди цінують насамперед як поживний і вітамінний харчовий продукт.",
+        "health": "assets/data/md/uk/herbs/fragaria_vesca.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/fragaria_vesca.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/fragaria_vesca.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/fragaria_vesca.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/fragaria_vesca.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/fragaria_vesca.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/fragaria_vesca.md"
+      }
+    }
+  },
+  {
+    "id": "herb_025",
+    "categoryId": "herbs",
+    "title": "Frangula alnus",
+    "image": "assets/images/herbs/frangula_alnus.webp",
+    "translations": {
+      "uk": {
+        "name": "Крушина ламка",
+        "description": "У сучасній та традиційній фітотерапії витримана кора крушини ламкої застосовується виключно як проносний засіб при епізодичних закрепах.",
+        "health": "assets/data/md/uk/herbs/frangula_alnus.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/frangula_alnus.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/frangula_alnus.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/frangula_alnus.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/frangula_alnus.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/frangula_alnus.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/frangula_alnus.md"
+      }
+    }
+  },
+  {
+    "id": "herb_026",
+    "categoryId": "herbs",
+    "title": "Fumaria_officinalis",
+    "image": "assets/images/herbs/fumaria_officinalis.webp",
+    "translations": {
+      "uk": {
+        "name": "Рутка лікарська",
+        "description": "У європейській та народній фітотерапії рутку лікарську традиційно розглядають як засіб для м'якої підтримки гепатобіліарної та травної систем.",
+        "health": "assets/data/md/uk/herbs/fumaria_officinalis.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/fumaria_officinalis.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/fumaria_officinalis.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/fumaria_officinalis.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/fumaria_officinalis.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/fumaria_officinalis.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/fumaria_officinalis.md"
+      }
+    }
+  },
+  {
+    "id": "herb_027",
+    "categoryId": "herbs",
+    "title": "Galium_aparine",
+    "image": "assets/images/herbs/galium_aparine.webp",
+    "translations": {
+      "uk": {
+        "name": "Підмаренник чіпкий",
+        "description": "Застосування підмаренника чіпкого в медицині: урологія, дерматологія, лімфатична система, гастроентерологія.",
+        "health": "assets/data/md/uk/herbs/galium_aparine.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/galium_aparine.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/galium_aparine.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/galium_aparine.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/galium_aparine.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/itherbs//galium_aparine.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/galium_aparine.md"
+      }
+    }
+  },
+  {
+    "id": "herb_028",
+    "categoryId": "herbs",
+    "title": "Gentiana cruciata",
+    "image": "assets/images/herbs/gentiana_cruciata.webp",
+    "translations": {
+      "uk": {
+        "name": "Тирлич хрещатий",
+        "description": "У народній медицині та фітотерапії тирлич хрещатий традиційно застосовують як гіркий засіб для підтримки травлення та апетиту.",
+        "health": "assets/data/md/uk/herbs/gentiana_cruciata.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/gentiana_cruciata.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/gentiana_cruciata.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/gentiana_cruciata.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/gentiana_cruciata.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/gentiana_cruciata.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/gentiana_cruciata.md"
+      }
+    }
+  },
+  {
+    "id": "herb_029",
+    "categoryId": "herbs",
+    "title": "Geranium pratense",
+    "image": "assets/images/herbs/geranium_pratense.webp",
+    "translations": {
+      "uk": {
+        "name": "Герань лучна",
+        "description": "У народній медицині герань лучна використовується переважно як м'який в'яжучий, заспокійливий і місцевий протизапальний засіб.",
+        "health": "assets/data/md/uk/herbs/geranium_pratense.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/geranium_pratense.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/geranium_pratense.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/geranium_pratense.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/geranium_pratense.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/geranium_pratense.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/geranium_pratense.md"
+      }
+    }
+  },
+  {
+    "id": "herb_030",
+    "categoryId": "herbs",
+    "title": "Geranium robertianum",
+    "image": "assets/images/herbs/geranium_robertianum.webp",
+    "translations": {
+      "uk": {
+        "name": "Герань Робертова",
+        "description": "У народній медицині герань Робертова традиційно застосовується як м'який в'яжучий і місцевий засіб при легких подразненнях шкіри чи слизових.",
+        "health": "assets/data/md/uk/herbs/geranium_robertianum.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/geranium_robertianum.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/geranium_robertianum.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/geranium_robertianum.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/geranium_robertianum.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/geranium_robertianum.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/geranium_robertianum.md"
+      }
+    }
+  },
+  {
+    "id": "herb_031",
+    "categoryId": "herbs",
+    "title": "Geranium sylvaticum",
+    "image": "assets/images/herbs/geranium_sylvaticum.webp",
+    "translations": {
+      "uk": {
+        "name": "Герань лісова",
+        "description": "У народній медицині герань лісова традиційно застосовується як м'який в'яжучий та місцевий заспокійливий/протизапальний засіб, близький за профілем до герані лучної.",
+        "health": "assets/data/md/uk/herbs/geranium_sylvaticum.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/geranium_sylvaticum.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/geranium_sylvaticum.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/geranium_sylvaticum.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/geranium_sylvaticum.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/geranium_sylvaticum.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/geranium_sylvaticum.md"
+      }
+    }
+  },
+  {
+    "id": "herb_032",
+    "categoryId": "herbs",
+    "title": "Geum rivaleй",
+    "image": "assets/images/herbs/geum_rivale.webp",
+    "translations": {
+      "uk": {
+        "name": "Гравілат річковий",
+        "description": "У народній медицині гравілат річковий використовується як в'яжучий та місцевий засіб при легких травних або поверхневих подразненнях.",
+        "health": "assets/data/md/uk/herbs/geum_rivale.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/geum_rivale.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/geum_rivale.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/geum_rivale.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/geum_rivale.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/geum_rivale.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/geum_rivale.md"
+      }
+    }
+  },
+  {
+    "id": "herb_033",
+    "categoryId": "herbs",
+    "title": "Glechoma hederacea",
+    "image": "assets/images/herbs/glechoma_hederacea.webp",
+    "translations": {
+      "uk": {
+        "name": "Розхідник звичайний",
+        "description": "У народній і традиційній медицині розхідник звичайний використовується переважно як м'який відхаркувальний, в'яжучий і місцевий засіб.",
+        "health": "assets/data/md/ukherbs/glechoma_hederacea.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/glechoma_hederacea.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/glechoma_hederacea.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/glechoma_hederacea.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/glechoma_hederacea.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/glechoma_hederacea.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/glechoma_hederacea.md"
+      }
+    }
+  },
+  {
+    "id": "herb_034",
+    "categoryId": "herbs",
+    "title": "Glycyrrhiza glabra",
+    "image": "assets/images/herbs/glycyrrhiza_glabra.webp",
+    "translations": {
+      "uk": {
+        "name": "Солодкий корінь",
+        "description": "Корінь солодки містить гліциризин, який приблизно у 30–50 разів солодший за звичайний цукор.",
+        "health": "assets/data/md/uk/herbs/glycyrrhiza_glabra.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/glycyrrhiza_glabra.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/glycyrrhiza_glabra.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/glycyrrhiza_glabra.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/glycyrrhiza_glabra.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/glycyrrhiza_glabra.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/glycyrrhiza_glabra.md"
+      }
+    }
+  },
+  {
+    "id": "herb_035",
+    "categoryId": "herbs",
+    "title": "Guelder rose",
+    "image": "assets/images/herbs/guelder_rose.webp",
+    "translations": {
+      "uk": {
+        "name": "Лікувальні властивості калини",
+        "description": "Калина досить корисна від низки захворювань, хороший засіб для насичення організма вітамінами та мінералами. ",
+        "health": "assets/data/md/uk/herbs/guelder_rose.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/guelder_rose.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/guelder_rose.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/guelder_rose.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/guelder_rose.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/guelder_rose.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/guelder_rose.md"
+      }
+    }
+  },
+  {
+    "id": "herb_036",
+    "categoryId": "herbs",
+    "title": "Heracleum sibiricum",
+    "image": "assets/images/herbs/heracleum_sibiricum.webp",
+    "translations": {
+      "uk": {
+        "name": "Борщівник сибірський",
+        "description": "У народній та традиційній медицині борщівник сибірський згадується переважно як засіб для підтримки травлення, м'якого зняття спазмів або як загальнозміцнювальна рослина минулого.",
+        "health": "assets/data/md/uk/herbs/heracleum_sibiricum.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/heracleum_sibiricum.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/heracleum_sibiricum.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/heracleum_sibiricum.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/heracleum_sibiricum.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/heracleum_sibiricum.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/heracleum_sibiricum.md"
+      }
+    }
+  },
+  {
+    "id": "herb_037",
+    "categoryId": "herbs",
+    "title": "Hop",
+    "image": "assets/images/herbs/hop.webp",
+    "translations": {
+      "uk": {
+        "name": "Хміль",
+        "description": "Хміль використовують на виробництві, всім відомо, що з нього роблять пиво, але я думаю мало хто знає яку саме користь він дає для організму в лікарських цілях. Хміль застосовують як в народній так і в традиційній медицині, широко використовують в косметології.",
+        "health": "assets/data/md/uk/herbs/hop.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/hop.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/hop.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/hop.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/hop.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/hop.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/hop.md"
+      }
+    }
+  },
+  {
+    "id": "herb_038",
+    "categoryId": "herbs",
+    "title": "Hypericum",
+    "image": "assets/images/herbs/hypericum.webp",
+    "translations": {
+      "uk": {
+        "name": "Звіробій",
+        "description": "Звіробій має заспокійливу, протизапальну, антисептичну та жовчогінну дію.",
+        "health": "assets/data/md/uk/herbs/hypericum.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/hypericum.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/hypericum.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/hypericum.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/hypericum.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/hypericum.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/hypericum.md"
+      }
+    }
+  },
+  {
+    "id": "herb_039",
+    "categoryId": "herbs",
+    "title": "Hypericum",
+    "image": "assets/images/herbs/hypericum.webp",
+    "translations": {
+      "uk": {
+        "name": "Звіробій",
+        "description": "Звіробій має заспокійливу, протизапальну, антисептичну та жовчогінну дію.",
+        "health": "assets/data/md/uk/herbs/hypericum.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/hypericum.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/hypericum.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/hypericum.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/hypericum.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/hypericum.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/hypericum.md"
+      }
+    }
+  },
+  {
+    "id": "herb_040",
+    "categoryId": "herbs",
+    "title": "Immortelle",
+    "image": "assets/images/herbs/immortelle.webp",
+    "translations": {
+      "uk": {
+        "name": "Цмин пісковий",
+        "description": "Завдяки вмісту в квітках аренарин — він є антибіотиком, що впливає на бактерії та знижує їх. ",
+        "health": "assets/data/md/uk/herbs/immortelle.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/immortelle.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/immortelle.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/immortelle.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/immortelle.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/immortelle.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/immortelle.md"
+      }
+    }
+  },
+  {
+    "id": "herb_041",
+    "categoryId": "herbs",
+    "title": "Ivan tea",
+    "image": "assets/images/herbs/ivan_tea.webp",
+    "translations": {
+      "uk": {
+        "name": "Іван-чай",
+        "description": "Наші предки цінували її за здатність знімати стрес, нормалізувати травлення, покращувати сон та зміцнювати імунітет.",
+        "health": "assets/data/md/uk/herbs/ivan_tea.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/ivan_tea.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/ivan_tea.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/ivan_tea.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/ivan_tea.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/ivan_tea.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/ivan_tea.md"
+      }
+    }
+  },
+  {
+    "id": "herb_042",
+    "categoryId": "herbs",
+    "title": "Juglans_regia",
+    "image": "assets/images/herbs/juglans_regia.webp",
+    "translations": {
+      "uk": {
+        "name": "Горіх волоський",
+        "description": "У сучасній та традиційній фітотерапії листя горіха волоського застосовують насамперед зовнішньо та в помірних дозах як м'який в'яжучий засіб, а ядра цінують як поживний компонент збалансованого раціону.",
+        "health": "assets/data/md/uk/herbs/juglans_regia.md",
+        "youTube": "https://youtu.be/Uzl_osLZa1A"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/juglans_regia.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/juglans_regia.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/juglans_regia.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/juglans_regia.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/juglans_regia.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/juglans_regia.md"
+      }
+    }
+  },
+  {
+    "id": "herb_043",
+    "categoryId": "herbs",
+    "title": "Lamium album",
+    "image": "assets/images/herbs/lamium_album.webp",
+    "translations": {
+      "uk": {
+        "name": "Глуха кропива біла",
+        "description": "Застосовують: гінекологія, пульмонологія, гастроентерологія, урологія, дерматологія.",
+        "health": "assets/data/md/uk/herbs/lamium_album.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/lamium_album.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/lamium_album.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/lamium_album.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/lamium_album.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/lamium_album.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/lamium_album.md"
+      }
+    }
+  },
+  {
+    "id": "herb_044",
+    "categoryId": "herbs",
+    "title": "Lamium amplexicaule",
+    "image": "assets/images/herbs/lamium_amplexicaule.webp",
+    "translations": {
+      "uk": {
+        "name": "Глуха кропива стеблообгортна",
+        "description": "На відміну від деяких інших видів глухої кропиви, цей вид не має добре встановленого застосування в сучасній доказовій медицині.",
+        "health": "assets/data/md/uk/herbs/lamium_amplexicaule.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/lamium_amplexicaule.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/lamium_amplexicaule.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/lamium_amplexicaule.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/lamium_amplexicaule.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/lamium_amplexicaule.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/lamium_amplexicaule.md"
+      }
+    }
+  },
+  {
+    "id": "herb_045",
+    "categoryId": "herbs",
+    "title": "Lamium purpureum",
+    "image": "assets/images/herbs/lamium_purpureum.webp",
+    "translations": {
+      "uk": {
+        "name": "Глуха кропива пурпурова",
+        "description": "Застосування в: гінекології, гастроентерології, урології, пульмонології, дерматології.",
+        "health": "assets/data/md/uk/herbs/lamium_purpureum.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/lamium_purpureum.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/lamium_purpureum.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/lamium_purpureum.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/lamium_purpureum.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/lamium_purpureum.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/lamium_purpureum.md"
+      }
+    }
+  },
+  {
+    "id": "herb_046",
+    "categoryId": "herbs",
+    "title": "Marigold",
+    "image": "assets/images/herbs/marigold.webp",
+    "translations": {
+      "uk": {
+        "name": "Чорнобривці",
+        "description": "Лікувальні властивості зосередженні у квітках чорнобривців.",
+        "health": "assets/data/md/uk/herbs/marigold.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/marigold.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/marigold.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/marigold.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/marigold.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/marigold.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/marigold.md"
+      }
+    }
+  },
+  {
+    "id": "herb_047",
+    "categoryId": "herbs",
+    "title": "Melissa",
+    "image": "assets/images/herbs/melissa.webp",
+    "translations": {
+      "uk": {
+        "name": "Меліса лікарська",
+        "description": "Мелісу застосовують в: неврології, гастроентерології, кардіології, дерматології, косметології.",
+        "health": "assets/data/md/uk/herbs/melissa.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/melissa.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/melissa.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/melissa.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/melissa.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/melissa.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/melissa.md"
+      }
+    }
+  },
+  {
+    "id": "herb_048",
+    "categoryId": "herbs",
+    "title": "Mint",
+    "image": "assets/images/herbs/mint.webp",
+    "translations": {
+      "uk": {
+        "name": "Мʼята",
+        "description": "Мʼята виявляє цілющий вплив при захворюваннях більшості органів та систем людського організму.",
+        "health": "assets/data/md/uk/herbs/mint.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/mint.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/mint.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/mint.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/mint.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/mint.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/mint.md"
+      }
+    }
+  },
+  {
+    "id": "herb_049",
+    "categoryId": "herbs",
+    "title": "Nettle",
+    "image": "assets/images/herbs/nettle.webp",
+    "translations": {
+      "uk": {
+        "name": "Кропива",
+        "description": "Кропива — це надзвичайно корисна рослина яку потрібно використовути від великої кількості захворювань.",
+        "health": "assets/data/md/uk/herbs/nettle.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/nettle.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/nettle.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/nettle.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/nettle.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/nettle.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/nettle.md"
+      }
+    }
+  },
+  {
+    "id": "herb_050",
+    "categoryId": "herbs",
+    "title": "Oak bark",
+    "image": "assets/images/herbs/oak_bark.webp",
+    "translations": {
+      "uk": {
+        "name": "Кора дуба",
+        "description": "Найчастіше кору дуба застосовують як зовнішньо так і внутрішньо при запальних процесах завдяки її вʼяжучій дії та процесу денатурації білків.",
+        "health": "assets/data/md/uk/herbs/oak_bark.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/oak_bark.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/oak_bark.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/oak_bark.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/oak_bark.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/oak_bark.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/oak_bark.md"
+      }
+    }
+  },
+  {
+    "id": "herb_051",
+    "categoryId": "herbs",
+    "title": "Parsley",
+    "image": "assets/images/herbs/parsley.webp",
+    "translations": {
+      "uk": {
+        "name": "Петрушка",
+        "description": "Петрушка чудовий помічник при відсутності апетиту, анемії, анорексії, депресії, гастриті і розладах травлення, ревматизмі.",
+        "health": "assets/data/md/uk/herbs/parsley.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/parsley.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/parsley.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/parsley.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/parsley.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/parsley.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/parsley.md"
+      }
+    }
+  },
+  {
+    "id": "herb_052",
+    "categoryId": "herbs",
+    "title": "Pear",
+    "image": "assets/images/herbs/pear.webp",
+    "translations": {
+      "uk": {
+        "name": "Дика груша",
+        "description": "Дику грушу можна віднести до категорії домашня аптечка за своїми лікувальними властивостями.",
+        "health": "assets/data/md/uk/herbs/pear.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/pear.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/pear.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/pear.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/pear.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/pear.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/pear.md"
+      }
+    }
+  },
+  {
+    "id": "herb_053",
+    "categoryId": "herbs",
+    "title": "Pentanema britannicum",
+    "image": "assets/images/herbs/pentanema_britannicum.webp",
+    "translations": {
+      "uk": {
+        "name": "Оман британський",
+        "description": "У народній медицині оман британський традиційно застосовують як м'який жовчогінний, відхаркувальний або в'яжучий засіб.",
+        "health": "assets/data/md/uk/herbs/pentanema_britannicum.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/pentanema_britannicum.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/pentanema_britannicum.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/pentanema_britannicum.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/pentanema_britannicum.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/pentanema_britannicum.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/pepentanema_britannicumar.md"
+      }
+    }
+  },
+  {
+    "id": "herb_054",
+    "categoryId": "herbs",
+    "title": "Periwinkle",
+    "image": "assets/images/herbs/periwinkle.webp",
+    "translations": {
+      "uk": {
+        "name": "Барвінок малий",
+        "description": "В народі використовують барвінок малий як загоюючий, кровоспинний в тому числі при кровотечах з носа, з матки.",
+        "health": "assets/data/md/uk/herbs/periwinkle.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/periwinkle.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/periwinkle.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/periwinkle.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/periwinkle.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/periwinkle.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/periwinkle.md"
+      }
+    }
+  },
+  {
+    "id": "herb_055",
+    "categoryId": "herbs",
+    "title": "Rosa canina",
+    "image": "assets/images/herbs/rosa_canina.webp",
+    "translations": {
+      "uk": {
+        "name": "Шипшина звичайна",
+        "description": "Шипшина є однією з найбагатших природних рослинних сировин на вітамін С.",
+        "health": "assets/data/md/uk/herbs/rosa_canina.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/rosa_canina.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/rosa_canina.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/rosa_canina.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/rosa_canina.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/rosa_canina.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/rosa_canina.md"
+      }
+    }
+  },
+  {
+    "id": "herb_056",
+    "categoryId": "herbs",
+    "title": "Thyme",
+    "image": "assets/images/herbs/thyme.webp",
+    "translations": {
+      "uk": {
+        "name": "Чебрець",
+        "description": "Чебрець – це не лише цілюща рослина, але й універсальний засіб для здоров’я.",
+        "health": "assets/data/md/uk/herbs/thyme.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/thyme.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/thyme.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/thyme.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/thyme.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/thyme.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/thyme.md"
+      }
+    }
+  },
+  {
+    "id": "herb_057",
+    "categoryId": "herbs",
+    "title": "Trifolium pratense",
+    "image": "assets/images/herbs/trifolium_pratense.webp",
+    "translations": {
+      "uk": {
+        "name": "Червона конюшина",
+        "description": "Червона конюшина здавна використовується в народній медицині.",
+        "health": "assets/data/md/uk/herbs/trifolium_pratense.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/trifolium_pratense.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/trifolium_pratense.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/trifolium_pratense.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/trifolium_pratense.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/trifolium_pratense.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/trifolium_pratense.md"
+      }
+    }
+  },
+  {
+    "id": "herb_058",
+    "categoryId": "herbs",
+    "title": "Trifolium repens",
+    "image": "assets/images/herbs/trifolium_repens.webp",
+    "translations": {
+      "uk": {
+        "name": "Біла конюшина",
+        "description": "Біла конюшина має давню історію народного використання.",
+        "health": "assets/data/md/uk/herbs/trifolium_repens.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/trifolium_repens.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/trifolium_repens.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/trifolium_repens.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/trifolium_repens.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/trifolium_repens.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/trifolium_repens.md"
+      }
+    }
+  },
+  {
+    "id": "herb_059",
+    "categoryId": "herbs",
+    "title": "Verbascum thapsus",
+    "image": "assets/images/herbs/verbascum_thapsus.webp",
+    "translations": {
+      "uk": {
+        "name": "Коров'як звичайний",
+        "description": "Найбільше практичне значення мають його квітки, які традиційно застосовують для приготування настоїв при подразненні горла.",
+        "health": "assets/data/md/uk/herbs/verbascum_thapsus.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/verbascum_thapsus.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/verbascum_thapsus.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/verbascum_thapsus.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/verbascum_thapsus.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/verbascum_thapsus.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/verbascum_thapsus.md"
+      }
+    }
+  },
+  {
+    "id": "herb_060",
+    "categoryId": "herbs",
+    "title": "Verbascum",
+    "image": "assets/images/herbs/verbascum.webp",
+    "translations": {
+      "uk": {
+        "name": "Дивина густоквіткова",
+        "description": "Дивина густоквіткова відома насамперед завдяки традиційному використанню квіток при захворюваннях верхніх дихальних шляхів.",
+        "health": "assets/data/md/uk/herbs/verbascum.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/verbascum.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/verbascum.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/verbascum.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/verbascum.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/verbascum.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/verbascum.md"
+      }
+    }
+  },
+  {
+    "id": "herb_061",
+    "categoryId": "herbs",
+    "title": "Wild flowers",
+    "image": "assets/images/herbs/wild_flowers.webp",
+    "translations": {
+      "uk": {
+        "name": "Цвіт дички",
+        "description": "Цвіт дички — це справжній скарб подарований Богом людству тому пийте у вигляді чаю не тільки для подолання хвороб.",
+        "health": "assets/data/md/uk/herbs/wild_flowers.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/enherbs//wild_flowers.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/wild_flowers.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/wild_flowers.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/wild_flowers.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/wild_flowers.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/wild_flowers.md"
+      }
+    }
+  },
+  {
+    "id": "herb_062",
+    "categoryId": "herbs",
+    "title": "Yarrow",
+    "image": "assets/images/herbs/yarrow.webp",
+    "translations": {
+      "uk": {
+        "name": "Деревій звичайний",
+        "description": "Деревій звичайний — це досить популярна лікарська рослина її використовують як в народній медицині так і в науковій.",
+        "health": "assets/data/md/uk/herbs/yarrow.md"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/herbs/yarrow.md"
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/herbs/yarrow.md"
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/herbs/yarrow.md"
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/herbs/yarrow.md"
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/herbs/yarrow.md"
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/herbs/yarrow.md"
       }
     }
   }

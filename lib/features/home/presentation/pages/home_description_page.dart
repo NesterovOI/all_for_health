@@ -99,6 +99,15 @@ class _HomeDescriptionPageState extends ConsumerState<HomeDescriptionPage> {
                           color: theme.colorScheme.primary,
                         ),
                         h2: theme.textTheme.titleMedium,
+
+                        strong: theme.textTheme.bodyMedium?.copyWith(
+                          fontWeight: FontWeight.bold,
+                        ),
+
+                        em: theme.textTheme.bodyMedium?.copyWith(
+                          fontStyle: FontStyle.italic,
+                        ),
+
                         a: TextStyle(
                           color: theme.colorScheme.primary,
                           decoration: TextDecoration.underline,

@@ -1,44 +1,44 @@
 [
   {
-    "id": "disease_001",
+    "id": "recipe_001",
     "categoryId": "diseases",
-    "title": "Сезонна алергія",
-    "image": "assets/images/menu/menu2.webp",
+    "title": "Sore throat",
+    "image": "assets/images/diseases/sore_throat.webp",
     "translations": {
       "uk": {
-        "name": "Сезонна алергія",
-        "description": "Реакція імунної системи на пилок рослин, яка супроводжується чханням та закладеністю носа.",
-        "health": "assets/data/md/uk/seasonal_allergy.md"
+        "name": "Лікуємо горло",
+        "description": "Перш за все, важливо розуміти, що ангіна – це запалення мигдалин.",
+        "health": "assets/data/md/uk/diseases/sore_throat.md"
       },
       "en": {
-        "name": "Seasonal Allergy",
-        "description": "Immune response to pollen causing sneezing, congestion, and itchy eyes.",
-        "health": "assets/data/md/en/seasonal_allergy.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/diseases/sore_throat.md"
       },
       "pl": {
-        "name": "Alergia sezonowa",
-        "description": "Reakcja układu odpornościowego na pyłki roślin objawiająca się katarem i kichaniem.",
-        "health": "assets/data/md/pl/seasonal_allergy.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/diseases/sore_throat.md"
       },
       "de": {
-        "name": "Saisonale Allergie",
-        "description": "Reaktion des Immunsystems auf Pollen mit Niesen und verstopfter Nase.",
-        "health": "assets/data/md/de/seasonal_allergy.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/diseases/sore_throat.md"
       },
       "fr": {
-        "name": "Allergie saisonnière",
-        "description": "Réaction du système immunitaire au pollen entraînant éternuements et gêne nasale.",
-        "health": "assets/data/md/fr/seasonal_allergy.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/diseases/sore_throat.md"
       },
       "it": {
-        "name": "Allergia stagionale",
-        "description": "Risposta del sistema immunitario ai pollini con starnuti e congestione nasale.",
-        "health": "assets/data/md/it/seasonal_allergy.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/diseases/sore_throat.md"
       },
       "es": {
-        "name": "Alergia estacional",
-        "description": "Respuesta del sistema inmunitario al polen que provoca estornudos y congestión.",
-        "health": "assets/data/md/es/seasonal_allergy.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/diseases/sore_throat.md"
       }
     }
   },

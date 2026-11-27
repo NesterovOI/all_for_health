@@ -77,14 +77,55 @@ flutter:
   # To add assets to your application, add an assets section, like this:
   assets:
      - assets/data/json/
-     - assets/data/md/de/
-     - assets/data/md/en/
-     - assets/data/md/es/
-     - assets/data/md/fr/
-     - assets/data/md/it/
-     - assets/data/md/pl/
-     - assets/data/md/uk/
+     - assets/data/md/de/herbs/
+     - assets/data/md/en/herbs/
+     - assets/data/md/es/herbs/
+     - assets/data/md/fr/herbs/
+     - assets/data/md/it/herbs/
+     - assets/data/md/pl/herbs/
+     - assets/data/md/uk/herbs/
+     - assets/data/md/de/cooking/
+     - assets/data/md/en/cooking/
+     - assets/data/md/es/cooking/
+     - assets/data/md/fr/cooking/
+     - assets/data/md/it/cooking/
+     - assets/data/md/pl/cooking/
+     - assets/data/md/uk/cooking/ 
+     - assets/data/md/de/diseases/
+     - assets/data/md/en/diseases/
+     - assets/data/md/es/diseases/
+     - assets/data/md/fr/diseases/
+     - assets/data/md/it/diseases/
+     - assets/data/md/pl/diseases/
+     - assets/data/md/uk/diseases/ 
+     - assets/data/md/de/microelements/
+     - assets/data/md/en/microelements/
+     - assets/data/md/es/microelements/
+     - assets/data/md/fr/microelements/
+     - assets/data/md/it/microelements/
+     - assets/data/md/pl/microelements/
+     - assets/data/md/uk/microelements/ 
+     - assets/data/md/de/products/
+     - assets/data/md/en/products/
+     - assets/data/md/es/products/
+     - assets/data/md/fr/products/
+     - assets/data/md/it/products/
+     - assets/data/md/pl/products/
+     - assets/data/md/uk/products/ 
+     - assets/data/md/de/recipes/
+     - assets/data/md/en/recipes/
+     - assets/data/md/es/recipes/
+     - assets/data/md/fr/recipes/
+     - assets/data/md/it/recipes/
+     - assets/data/md/pl/recipes/
+     - assets/data/md/uk/recipes/ 
      - assets/images/menu/
+     - assets/images/cooking/
+     - assets/images/diseases/
+     - assets/images/herbs/
+     - assets/images/microelements/
+     - assets/images/products/
+     - assets/images/recipes/
      - assets/images/icon/
 
   # An image asset can refer to one or more resolution-specific "variants", see
