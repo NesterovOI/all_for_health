@@ -8,37 +8,44 @@
       "uk": {
         "name": "Лікуємо грип",
         "description": "Перелік рецнптів для лікування грипу.",
-        "health": "assets/data/md/uk/recipes/treating_the_flu.md"
+        "health": "assets/data/md/uk/recipes/treating_the_flu.md",
+        "youTube": "https://youtu.be/C9hIEZhDZN4"
       },
       "en": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/en/recipes/treating_the_flu.md"
+        "health": "assets/data/md/en/recipes/treating_the_flu.md",
+        "youTube": ""
       },
       "pl": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/pl/recipes/treating_the_flu.md"
+        "health": "assets/data/md/pl/recipes/treating_the_flu.md",
+        "youTube": ""
       },
       "de": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/de/recipes/treating_the_flu.md"
+        "health": "assets/data/md/de/recipes/treating_the_flu.md",
+        "youTube": ""
       },
       "fr": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/fr/recipes/treating_the_flu.md"
+        "health": "assets/data/md/fr/recipes/treating_the_flu.md",
+        "youTube": ""
       },
       "it": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/it/recipes/treating_the_flu.md"
+        "health": "assets/data/md/it/recipes/treating_the_flu.md",
+        "youTube": ""
       },
       "es": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/es/recipes/treating_the_flu.md"
+        "health": "assets/data/md/es/recipes/treating_the_flu.md",
+        "youTube": ""
       }
     }
   },
@@ -51,37 +58,994 @@
       "uk": {
         "name": "Лупа",
         "description": "Перелік рецептів як позбітися лупи",
-        "health": "assets/data/md/uk/recipes/dandruff.md"
+        "health": "assets/data/md/uk/recipes/dandruff.md",
+        "youTube": "https://youtu.be/72EGluJwmYs"
       },
       "en": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/en/recipes/dandruff.md"
+        "health": "assets/data/md/en/recipes/dandruff.md",
+        "youTube": ""
       },
       "pl": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/pl/recipes/dandruff.md"
+        "health": "assets/data/md/pl/recipes/dandruff.md",
+        "youTube": ""
       },
       "de": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/de/recipes/dandruff.md"
+        "health": "assets/data/md/de/recipes/dandruff.md",
+        "youTube": ""
       },
       "fr": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/fr/recipes/dandruff.md"
+        "health": "assets/data/md/fr/recipes/dandruff.md",
+        "youTube": ""
       },
       "it": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/it/recipes/dandruff.md"
+        "health": "assets/data/md/it/recipes/dandruff.md",
+        "youTube": ""
       },
       "es": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/es/recipes/dandruff.md"
+        "health": "assets/data/md/es/recipes/dandruff.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_003",
+    "categoryId": "recipes",
+    "title": "Sore throat",
+    "image": "assets/images/recipes/sore_throat.webp",
+    "translations": {
+      "uk": {
+        "name": "Лікуємо горло",
+        "description": "Перш за все, важливо розуміти, що ангіна – це запалення мигдалин.",
+        "health": "assets/data/md/uk/recipes/sore_throat.md",
+        "youTube": "https://youtu.be/mJjYx0Ah51w"
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/sore_throat.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/sore_throat.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/sore_throat.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/sore_throat.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/sore_throat.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/sore_throat.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_003",
+    "categoryId": "recipes",
+    "title": "Геморой",
+    "image": "assets/images/recipes/hemorrhoids.webp",
+    "translations": {
+      "uk": {
+        "name": "Геморой",
+        "description": "Геморой — поширений стан, який може супроводжуватися свербежем, печінням, дискомфортом, болем і кровотечею під час випорожнення. У народній медицині для полегшення цих симптомів традиційно використовували лікарські рослини, теплі ванночки, компреси та різноманітні домашні засоби.",
+        "health": "assets/data/md/uk/recipes/hemorrhoids.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/hemorrhoids.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/hemorrhoids.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/hemorrhoids.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/hemorrhoids.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/hemorrhoids.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/hemorrhoids.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_004",
+    "categoryId": "recipes",
+    "title": "При болі в суглобах",
+    "image": "assets/images/recipes/joints.webp",
+    "translations": {
+      "uk": {
+        "name": "При болі в суглобах",
+        "description": "Біль у суглобах — поширена проблема, яка може виникати в будь-якому віці.",
+        "health": "assets/data/md/uk/recipes/joints.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/joints.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/joints.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/joints.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/joints.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/joints.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/joints.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_005",
+    "categoryId": "recipes",
+    "title": "Народні рецепти при артрозі",
+    "image": "assets/images/recipes/arthrosis.webp",
+    "translations": {
+      "uk": {
+        "name": "Народні рецепти при артрозі",
+        "description": "Артроз — це хронічне захворювання суглобів, яке потребує комплексного підходу.",
+        "health": "assets/data/md/uk/recipes/arthrosis.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/arthrosis.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/arthrosis.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/arthrosis.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/arthrosis.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/arthrosis.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/arthrosis.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_006",
+    "categoryId": "recipes",
+    "title": "Народні рецепти при артриті",
+    "image": "assets/images/recipes/arthritis.webp",
+    "translations": {
+      "uk": {
+        "name": "Народні рецепти при артриті",
+        "description": "Артрит — це захворювання або група захворювань, які супроводжуються запаленням суглобів.",
+        "health": "assets/data/md/uk/recipes/arthritis.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/arthritis.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/arthritis.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/arthritis.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/arthritis.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/arthritis.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/arthritis.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_007",
+    "categoryId": "recipes",
+    "title": "Народні рецепти при подагрі",
+    "image": "assets/images/recipes/gout.webp",
+    "translations": {
+      "uk": {
+        "name": "Народні рецепти при подагрі",
+        "description": "Подагра — це хронічне захворювання, яке потребує уважного ставлення до здоров'я",
+        "health": "assets/data/md/uk/recipes/gout.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/gout.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/gout.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/gout.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/gout.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/gout.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/gout.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_008",
+    "categoryId": "recipes",
+    "title": "Народні рецепти при ревматизмі",
+    "image": "assets/images/recipes/rheumatism.webp",
+    "translations": {
+      "uk": {
+        "name": "Народні рецепти при ревматизмі",
+        "description": "Ревматизм — назва, яку здавна використовують для позначення болю та запальних процесів у суглобах, м'язах і сполучній тканині.",
+        "health": "assets/data/md/uk/recipes/rheumatism.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/rheumatism.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/rheumatism.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/rheumatism.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/rheumatism.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/rheumatism.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/rheumatism.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_009",
+    "categoryId": "recipes",
+    "title": "При виразці шлунка",
+    "image": "assets/images/recipes/stomach_ulcer.webp",
+    "translations": {
+      "uk": {
+        "name": "При виразці шлунка",
+        "description": "Виразка шлунка — це захворювання, при якому на внутрішній оболонці шлунка утворюється дефект",
+        "health": "assets/data/md/uk/recipes/stomach_ulcer.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/stomach_ulcer.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/stomach_ulcer.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/stomach_ulcer.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/stomach_ulcer.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/stomach_ulcer.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/stomach_ulcer.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_010",
+    "categoryId": "recipes",
+    "title": "Для здоров'я та підтримки печінки",
+    "image": "assets/images/recipes/liver.webp",
+    "translations": {
+      "uk": {
+        "name": "Для здоров'я та підтримки печінки",
+        "description": "Печінка — один із найважливіших органів людського організму.",
+        "health": "assets/data/md/uk/recipes/liver.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/liver.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/liver.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/liver.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/liver.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/liver.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/liver.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_011",
+    "categoryId": "recipes",
+    "title": "При сечокам'яній хворобі",
+    "image": "assets/images/recipes/with_urolithiasis.webp",
+    "translations": {
+      "uk": {
+        "name": "При сечокам'яній хворобі",
+        "description": "Сечокам'яна хвороба — це захворювання, при якому в нирках або сечовивідних шляхах утворюються тверді відкладення мінеральних солей.",
+        "health": "assets/data/md/uk/recipes/with_urolithiasis.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/with_urolithiasis.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/with_urolithiasis.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/with_urolithiasis.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/with_urolithiasis.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/with_urolithiasis.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/with_urolithiasis.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_012",
+    "categoryId": "recipes",
+    "title": "Пієлонефрит",
+    "image": "assets/images/recipes/pyelonephritis.webp",
+    "translations": {
+      "uk": {
+        "name": "Пієлонефрит",
+        "description": "Пієлонефрит — це інфекційно-запальне захворювання нирок.",
+        "health": "assets/data/md/uk/recipes/pyelonephritis.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/pyelonephritis.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/pyelonephritis.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/pyelonephritis.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/pyelonephritis.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/pyelonephritis.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/pyelonephritis.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_013",
+    "categoryId": "recipes",
+    "title": "Сечогінні трави",
+    "image": "assets/images/recipes/diuretic_herbs.webp",
+    "translations": {
+      "uk": {
+        "name": "Сечогінні трави",
+        "description": "Сечогінні лікарські рослини здавна використовували в народній медицині для підтримки сечовиділення.",
+        "health": "assets/data/md/uk/recipes/diuretic_herbs.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/diuretic_herbs.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/diuretic_herbs.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/diuretic_herbs.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/diuretic_herbs.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/diuretic_herbs.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/diuretic_herbs.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_014",
+    "categoryId": "recipes",
+    "title": "Гельмінтози",
+    "image": "assets/images/recipes/helminthiasis.webp",
+    "translations": {
+      "uk": {
+        "name": "Гельмінтози",
+        "description": "Гельмінтози — це паразитарні захворювання, які виникають унаслідок потрапляння в організм людини паразитичних червів.",
+        "health": "assets/data/md/uk/recipes/helminthiasis.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/helminthiasis.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/helminthiasis.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/helminthiasis.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/helminthiasis.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/helminthiasis.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/helminthiasis.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_015",
+    "categoryId": "recipes",
+    "title": "При головному болю",
+    "image": "assets/images/recipes/with_a_headache.webp",
+    "translations": {
+      "uk": {
+        "name": "При головному болю",
+        "description": "Головний біль — одна з найпоширеніших скарг, яка може виникати через перевтому, стрес, недостатнє споживання води",
+        "health": "assets/data/md/uk/recipes/with_a_headache.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/with_a_headache.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/with_a_headache.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/with_a_headache.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/with_a_headache.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/with_a_headache.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/with_a_headache.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_015",
+    "categoryId": "recipes",
+    "title": "Безсоння",
+    "image": "assets/images/recipes/insomnia.webp",
+    "translations": {
+      "uk": {
+        "name": "Безсоння",
+        "description": "Безсоння — це порушення сну, за якого людині важко заснути.",
+        "health": "assets/data/md/uk/recipes/insomnia.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/insomnia.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/insomnia.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/insomnia.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/insomnia.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/insomnia.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/insomnia.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_016",
+    "categoryId": "recipes",
+    "title": "Депресія",
+    "image": "assets/images/recipes/depression.webp",
+    "translations": {
+      "uk": {
+        "name": "Депресія",
+        "description": "Депресія — це розлад психічного здоров'я.",
+        "health": "assets/data/md/uk/recipes/depression.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/depression.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/depression.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/depression.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/depression.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/depression.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/depression.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_017",
+    "categoryId": "recipes",
+    "title": "Підвищений артеріальний тиск",
+    "image": "assets/images/recipes/hypertension.webp",
+    "translations": {
+      "uk": {
+        "name": "Підвищений артеріальний тиск",
+        "description": "Гіпертензія — це стан, за якого кров тривалий час чинить надмірний тиск.",
+        "health": "assets/data/md/uk/recipes/hypertension.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/hypertension.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/hypertension.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/hypertension.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/hypertension.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/hypertension.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/hypertension.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_018",
+    "categoryId": "recipes",
+    "title": "Золотистий стафілокок",
+    "image": "assets/images/recipes/staphylococcus.webp",
+    "translations": {
+      "uk": {
+        "name": "Золотистий стафілокок",
+        "description": "Золотистий стафілокок — це бактерія, яка часто мешкає на шкірі та слизових оболонках",
+        "health": "assets/data/md/uk/recipes/staphylococcus.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/staphylococcus.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/staphylococcus.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/staphylococcus.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/staphylococcus.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/staphylococcus.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/staphylococcus.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "recipe_019",
+    "categoryId": "recipes",
+    "title": "Нежить",
+    "image": "assets/images/recipes/runny_nose.webp",
+    "translations": {
+      "uk": {
+        "name": "Нежить",
+        "description": "Нежить, або риніт, — це запалення слизової оболонки носа.",
+        "health": "assets/data/md/uk/recipes/runny_nose.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/recipes/runny_nose.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/recipes/runny_nose.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/recipes/runny_nose.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/recipes/runny_nose.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/recipes/runny_nose.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/recipes/runny_nose.md",
+        "youTube": ""
       }
     }
   }

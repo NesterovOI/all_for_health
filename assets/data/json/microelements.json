@@ -857,7 +857,7 @@
     "translations": {
       "uk": {
         "name": "Селен (Se)",
-        "description": "",
+        "description": "Селен (Se) — це життєво необхідний мікроелемент, який потрібний організму для нормальної роботи імунної системи, щитоподібної залози, репродуктивної системи та захисту клітин від окисного пошкодження.",
         "health": "assets/data/md/uk/microelements/selenium.md",
         "youTube": ""
       },
@@ -895,6 +895,56 @@
         "name": "",
         "description": "",
         "health": "assets/data/md/es/microelements/selenium.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_019",
+    "categoryId": "microelements",
+    "title": "Мідь (Cu)",
+    "image": "assets/images/microelements/copper.webp",
+    "translations": {
+      "uk": {
+        "name": "Мідь (Cu)",
+        "description": "Мідь (Cu) — це життєво необхідний мікроелемент, який бере участь у багатьох біохімічних процесах організму. Вона потрібна для нормального обміну заліза, утворення еритроцитів, вироблення енергії, роботи нервової системи, формування сполучної тканини та підтримання імунної функції.",
+        "health": "assets/data/md/uk/microelements/copper.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/copper.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/copper.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/copper.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/copper.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/copper.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/copper.md",
         "youTube": ""
       }
     }
