@@ -23,14 +23,14 @@ abstract class AppTheme {
         ),
         bodyLarge: TextStyle(
           fontSize: AppDimensions.fontSubheading,
-          fontWeight: FontWeight.bold,
+          fontWeight: FontWeight.normal,
           color: AppColors.lightTextPrimary,
           height: AppDimensions.spaceXXXS,
         ),
         bodyMedium: TextStyle(
           fontSize: AppDimensions.fontBody,
           color: AppColors.lightTextPrimary,
-          fontWeight: FontWeight.bold,
+          fontWeight: FontWeight.normal,
           height: AppDimensions.spaceXXXS,
         ),
         bodySmall: TextStyle(

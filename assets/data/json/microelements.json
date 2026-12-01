@@ -2,86 +2,900 @@
   {
     "id": "micro_001",
     "categoryId": "microelements",
-    "title": "Магній",
-    "image": "assets/images/menu/menu3.webp",
+    "title": "Макро та мікроелементи для організму",
+    "image": "assets/images/microelements/macro_and_micro.webp",
     "translations": {
       "uk": {
-        "name": "Магній",
-        "description": "Бере участь у роботі нервової системи, м'язів та енергетичному обміні клітин.",
-        "health": "assets/data/md/uk/magnesium.md"
+        "name": "Макро та мікроелементи для організму",
+        "description": "Яка ціність для організму",
+        "health": "assets/data/md/uk/microelements/macro_and_micro.md",
+        "youTube": ""
       },
       "en": {
-        "name": "Magnesium",
-        "description": "Supports nerve signaling, muscle function, and cellular energy production.",
-        "health": "assets/data/md/en/magnesium.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/macro_and_micro.md",
+        "youTube": ""
       },
       "pl": {
-        "name": "Magnez",
-        "description": "Wspiera układ nerwowy, pracę mięśni oraz metabolizm energetyczny.",
-        "health": "assets/data/md/pl/magnesium.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/macro_and_micro.md",
+        "youTube": ""
       },
       "de": {
-        "name": "Magnesium",
-        "description": "Unterstützt Nervenfunktion, Muskulatur und den Energiestoffwechsel.",
-        "health": "assets/data/md/de/magnesium.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/macro_and_micro.md",
+        "youTube": ""
       },
       "fr": {
-        "name": "Magnésium",
-        "description": "Participe au fonctionnement nerveux, musculaire et au métabolisme énergétique.",
-        "health": "assets/data/md/fr/magnesium.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/macro_and_micro.md",
+        "youTube": ""
       },
       "it": {
-        "name": "Magnesio",
-        "description": "Supporta il sistema nervoso, la funzione muscolare e il metabolismo energetico.",
-        "health": "assets/data/md/it/magnesium.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/macro_and_micro.md",
+        "youTube": ""
       },
       "es": {
-        "name": "Magnesio",
-        "description": "Contribuye a la función nerviosa, muscular y al metabolismo energético.",
-        "health": "assets/data/md/es/magnesium.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/macro_and_micro.md",
+        "youTube": ""
       }
     }
   },
   {
     "id": "micro_002",
     "categoryId": "microelements",
-    "title": "Цинк",
-    "image": "assets/images/menu/menu3.webp",
+    "title": "Вітамін А",
+    "image": "assets/images/microelements/vitamin_a.webp",
     "translations": {
       "uk": {
-        "name": "Цинк",
-        "description": "Важливий для імунного захисту, загоєння тканин і синтезу білків.",
-        "health": "assets/data/md/uk/zinc.md"
+        "name": "Вітамін А",
+        "description": "Вітамін А — це один із найважливіших жиророзчинних вітамінів",
+        "health": "assets/data/md/uk/microelements/vitamin_a.md",
+        "youTube": ""
       },
       "en": {
-        "name": "Zinc",
-        "description": "Essential for immune defense, tissue repair, and protein synthesis.",
-        "health": "assets/data/md/en/zinc.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/vitamin_a.md",
+        "youTube": ""
       },
       "pl": {
-        "name": "Cynk",
-        "description": "Ważny dla odporności, regeneracji tkanek i syntezy białek.",
-        "health": "assets/data/md/pl/zinc.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/vitamin_a.md",
+        "youTube": ""
       },
       "de": {
-        "name": "Zink",
-        "description": "Wichtig für die Immunabwehr, Geweberegeneration und Proteinsynthese.",
-        "health": "assets/data/md/de/zinc.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/vitamin_a.md",
+        "youTube": ""
       },
       "fr": {
-        "name": "Zinc",
-        "description": "Essentiel aux défenses immunitaires, à la réparation tissulaire et aux protéines.",
-        "health": "assets/data/md/fr/zinc.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/vitamin_a.md",
+        "youTube": ""
       },
       "it": {
-        "name": "Zinco",
-        "description": "Importante per le difese immunitarie, la riparazione dei tessuti e le proteine.",
-        "health": "assets/data/md/it/zinc.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/vitamin_a.md",
+        "youTube": ""
       },
       "es": {
-        "name": "Zinc",
-        "description": "Esencial para la defensa inmunitaria, la reparación tisular y las proteínas.",
-        "health": "assets/data/md/es/zinc.md"
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/vitamin_a.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_003",
+    "categoryId": "microelements",
+    "title": "Вітамін групи В",
+    "image": "assets/images/microelements/vitamin_b.webp",
+    "translations": {
+      "uk": {
+        "name": "Вітамін групи В",
+        "description": "",
+        "health": "assets/data/md/uk/microelements/vitamin_b.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/vitamin_b.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/vitamin_b.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/vitamin_b.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/vitamin_b.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/vitamin_b.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/vitamin_b.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_004",
+    "categoryId": "microelements",
+    "title": "Вітамін C",
+    "image": "assets/images/microelements/vitamin_c.webp",
+    "translations": {
+      "uk": {
+        "name": "Вітамін C",
+        "description": "Функції, користь для організму, джерела, дефіцит і надлишок",
+        "health": "assets/data/md/uk/microelements/vitamin_c.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/vitamin_c.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/vitamin_c.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/vitamin_c.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/vitamin_c.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/vitamin_c.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/vitamin_c.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_005",
+    "categoryId": "microelements",
+    "title": "Вітамін E",
+    "image": "assets/images/microelements/vitamin_e.webp",
+    "translations": {
+      "uk": {
+        "name": "Вітамін E",
+        "description": "Вітамін E — це група жиророзчинних сполук.",
+        "health": "assets/data/md/uk/microelements/vitamin_e.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/vitamin_e.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/vitamin_e.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/vitamin_e.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/vitamin_e.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/vitamin_e.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/vitamin_e.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_006",
+    "categoryId": "microelements",
+    "title": "Вітамін PP",
+    "image": "assets/images/microelements/vitamin_pp.webp",
+    "translations": {
+      "uk": {
+        "name": "Вітамін PP",
+        "description": "Вітамін PP — це водорозчинний вітамін групи B, який також відомий як вітамін B3.",
+        "health": "assets/data/md/uk/microelements/vitamin_pp.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/vitamin_pp.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/vitamin_pp.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/vitamin_pp.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/vitamin_pp.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/vitamin_pp.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/vitamin_pp.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_007",
+    "categoryId": "microelements",
+    "title": "Вітамін D",
+    "image": "assets/images/microelements/vitamin_d.webp",
+    "translations": {
+      "uk": {
+        "name": "Вітамін D",
+        "description": "Вітамін D — жиророзчинний вітамін і прогормон.",
+        "health": "assets/data/md/uk/microelements/vitamin_d.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/vitamin_d.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/vitamin_d.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/vitamin_d.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/vitamin_d.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/vitamin_d.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/vitamin_d.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_008",
+    "categoryId": "microelements",
+    "title": "Вітамін K",
+    "image": "assets/images/microelements/vitamin_k.webp",
+    "translations": {
+      "uk": {
+        "name": "Вітамін K",
+        "description": "Вітамін K — це жиророзчинний вітамін, який відіграє ключову роль у згортанні крові, метаболізмі кісткової тканини та захисті кровоносних судин від кальцифікації.",
+        "health": "assets/data/md/uk/microelements/vitamin_k.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/vitamin_k.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/vitamin_k.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/vitamin_k.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/vitamin_k.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/vitamin_k.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/vitamin_k.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_009",
+    "categoryId": "microelements",
+    "title": "Омега 3",
+    "image": "assets/images/microelements/omega_3.webp",
+    "translations": {
+      "uk": {
+        "name": "Омега 3",
+        "description": "Омега-3 — це група незамінних поліненасичених жирних кислот (ПНЖК), які є важливим будівельним матеріалом для клітинних мембран і регуляторами багатьох фізіологічних процесів в організмі.",
+        "health": "assets/data/md/uk/microelements/omega_3.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/omega_3.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/omega_3.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/omega_3.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/omega_3.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/omega_3.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/omega_3.md",
+        "youTube": ""
+      }
+    }
+  },
+   {
+    "id": "micro_010",
+    "categoryId": "microelements",
+    "title": "Магній (Mg)",
+    "image": "assets/images/microelements/property.webp",
+    "translations": {
+      "uk": {
+        "name": "Магній (Mg)",
+        "description": "Магній — це життєво необхідний макроелемент (мінерал), який виступає коферментом у понад 300 ферментативних системах організму та критично важливий для вироблення енергії, роботи м'язів і нервової системи, регуляції серцевого ритму, контролю рівня глюкози та артеріального тиску, а також міцності кісток.",
+        "health": "assets/data/md/uk/microelements/property.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/property.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/property.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/property.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/property.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/property.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/property.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_011",
+    "categoryId": "microelements",
+    "title": "Кальцій (Ca)",
+    "image": "assets/images/microelements/calcium.webp",
+    "translations": {
+      "uk": {
+        "name": "Кальцій (Ca)",
+        "description": "Кальцій — це найпоширеніший макроелемент (мінерал) в організмі людини, який є головним структурним компонентом кісток і зубів, а також необхідний для скорочення м'язів, передачі нервових імпульсів, згортання крові та клітинної сигналізації.",
+        "health": "assets/data/md/uk/microelements/calcium.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/calcium.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/calcium.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/calcium.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/calcium.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/calcium.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/calcium.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_012",
+    "categoryId": "microelements",
+    "title": "Калій (K)",
+    "image": "assets/images/microelements/potassium.webp",
+    "translations": {
+      "uk": {
+        "name": "Калій (K)",
+        "description": "Калій — один із найважливіших мінералів для людського організму.",
+        "health": "assets/data/md/uk/microelements/potassium.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/potassium.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/potassium.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/potassium.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/potassium.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/potassium.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/potassium.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_013",
+    "categoryId": "microelements",
+    "title": "Натрій (Na)",
+    "image": "assets/images/microelements/sodium.webp",
+    "translations": {
+      "uk": {
+        "name": "Натрій (Na)",
+        "description": "Натрій — незамінний макроелемент, який забезпечує нормальну роботу нервової системи, м'язів і серця, бере участь у підтриманні водного балансу та регуляції артеріального тиску.",
+        "health": "assets/data/md/uk/microelements/sodium.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/sodium.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/sodium.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/sodium.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/sodium.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/sodium.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/sodium.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_014",
+    "categoryId": "microelements",
+    "title": "Фосфор (P)",
+    "image": "assets/images/microelements/phosphorus.webp",
+    "translations": {
+      "uk": {
+        "name": "Фосфор (P)",
+        "description": "Фосфор — один із найважливіших макроелементів, необхідний для міцності кісток і зубів, вироблення енергії, роботи нервової системи та нормального функціонування клітин.",
+        "health": "assets/data/md/uk/microelements/phosphorus.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/phosphorus.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/phosphorus.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/phosphorus.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/phosphorus.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/phosphorus.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/phosphorus.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_015",
+    "categoryId": "microelements",
+    "title": "Залізо (Fe)",
+    "image": "assets/images/microelements/iron.webp",
+    "translations": {
+      "uk": {
+        "name": "Залізо (Fe)",
+        "description": "Залізо (Fe) — це життєво необхідний мікроелемент, який бере участь у транспортуванні кисню, виробленні енергії, роботі нервової системи, формуванні клітин крові та підтриманні імунної системи.",
+        "health": "assets/data/md/uk/microelements/iron.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/iron.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/iron.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/iron.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/iron.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/iron.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/iron.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_016",
+    "categoryId": "microelements",
+    "title": "Цинк (Zn)",
+    "image": "assets/images/microelements/zinc.webp",
+    "translations": {
+      "uk": {
+        "name": "Цинк (Zn)",
+        "description": "Цинк — один із найважливіших мікроелементів, необхідних для нормальної роботи імунної, нервової та репродуктивної систем, росту й відновлення тканин, синтезу білків і ДНК.",
+        "health": "assets/data/md/uk/microelements/zinc.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/zinc.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/zinc.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/zinc.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/zinc.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/zinc.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/zinc.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_017",
+    "categoryId": "microelements",
+    "title": "Йод (I)",
+    "image": "assets/images/microelements/iodine.webp",
+    "translations": {
+      "uk": {
+        "name": "Йод (I)",
+        "description": "Йод (I) — це життєво необхідний мікроелемент, який потрібний організму насамперед для вироблення гормонів щитоподібної залози — тироксину (Т4) і трийодтироніну (Т3).",
+        "health": "assets/data/md/uk/microelements/iodine.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/iodine.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/iodine.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/iodine.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/iodine.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/iodine.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/iodine.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "micro_018",
+    "categoryId": "microelements",
+    "title": "Селен (Se)",
+    "image": "assets/images/microelements/selenium.webp",
+    "translations": {
+      "uk": {
+        "name": "Селен (Se)",
+        "description": "",
+        "health": "assets/data/md/uk/microelements/selenium.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/microelements/selenium.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/microelements/selenium.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/microelements/selenium.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/microelements/selenium.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/microelements/selenium.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/microelements/selenium.md",
+        "youTube": ""
       }
     }
   }

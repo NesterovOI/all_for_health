@@ -1252,11 +1252,11 @@
   {
     "id": "prod_026",
     "categoryId": "products",
-    "title": "Редіска",
+    "title": "Редиска",
     "image": "assets/images/products/radish.webp",
     "translations": {
       "uk": {
-        "name": "Редіска",
+        "name": "Редиска",
         "description": "Редис — це овоч який появляється один із сперших на весні.",
         "health": "assets/data/md/uk/products/radish.md",
         "youTube": "https://youtu.be/OzAuUqwZFuQ"
@@ -1303,48 +1303,48 @@
     "id": "prod_027",
     "categoryId": "products",
     "title": "Родзинки",
-    "image": "assets/images/products/radish.webp",
+    "image": "assets/images/products/raisins.webp",
     "translations": {
       "uk": {
         "name": "Родзинки",
         "description": "Родзинки — це чудова заміна солодощам, прекрасний перекус та чудове доповнення до страв.",
-        "health": "assets/data/md/uk/products/radish.md",
+        "health": "assets/data/md/uk/products/raisins.md",
         "youTube": "https://youtu.be/9uMESRnDlQA"
       },
       "en": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/en/products/radish.md",
+        "health": "assets/data/md/en/products/raisins.md",
         "youTube": ""
       },
       "pl": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/pl/products/radish.md",
+        "health": "assets/data/md/pl/products/raisins.md",
         "youTube": ""
       },
       "de": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/de/products/radish.md",
+        "health": "assets/data/md/de/products/raisins.md",
         "youTube": ""
       },
       "fr": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/fr/products/radish.md",
+        "health": "assets/data/md/fr/products/raisins.md",
         "youTube": ""
       },
       "it": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/it/products/radish.md",
+        "health": "assets/data/md/it/products/raisins.md",
         "youTube": ""
       },
       "es": {
         "name": "",
         "description": "",
-        "health": "assets/data/md/es/products/radish.md",
+        "health": "assets/data/md/es/products/raisins.md",
         "youTube": ""
       }
     }
@@ -1445,56 +1445,6 @@
         "name": "",
         "description": "",
         "health": "assets/data/md/es/products/hazelnut.md",
-        "youTube": ""
-      }
-    }
-  },
-  {
-    "id": "prod_030",
-    "categoryId": "products",
-    "title": "Хурма",
-    "image": "assets/images/products/persimmon.webp",
-    "translations": {
-      "uk": {
-        "name": "Хурма",
-        "description": "",
-        "health": "assets/data/md/uk/products/persimmon.md",
-        "youTube": "https://youtu.be/zkYfFGFfJtQ"
-      },
-      "en": {
-        "name": "",
-        "description": "",
-        "health": "assets/data/md/en/products/persimmon.md",
-        "youTube": ""
-      },
-      "pl": {
-        "name": "",
-        "description": "",
-        "health": "assets/data/md/pl/products/persimmon.md",
-        "youTube": ""
-      },
-      "de": {
-        "name": "",
-        "description": "",
-        "health": "assets/data/md/de/products/persimmon.md",
-        "youTube": ""
-      },
-      "fr": {
-        "name": "",
-        "description": "",
-        "health": "assets/data/md/fr/products/persimmon.md",
-        "youTube": ""
-      },
-      "it": {
-        "name": "",
-        "description": "",
-        "health": "assets/data/md/it/products/persimmon.md",
-        "youTube": ""
-      },
-      "es": {
-        "name": "",
-        "description": "",
-        "health": "assets/data/md/es/products/persimmon.md",
         "youTube": ""
       }
     }
@@ -1695,6 +1645,106 @@
         "name": "",
         "description": "",
         "health": "assets/data/md/es/products/black_elderberry.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_034",
+    "categoryId": "products",
+    "title": "Полуниця",
+    "image": "assets/images/products/strawberry.webp",
+    "translations": {
+      "uk": {
+        "name": "Полуниця",
+        "description": "Полунуця — це ароматна, соковита і дуже смачна ягода.",
+        "health": "assets/data/md/uk/products/strawberry.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/strawberry.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/strawberry.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/strawberry.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/strawberry.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/strawberry.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/strawberry.md",
+        "youTube": ""
+      }
+    }
+  },
+  {
+    "id": "prod_035",
+    "categoryId": "products",
+    "title": "Черешня",
+    "image": "assets/images/products/merry.webp",
+    "translations": {
+      "uk": {
+        "name": "Черешня",
+        "description": "Черешня — це чудове джерело енергії.",
+        "health": "assets/data/md/uk/products/merry.md",
+        "youTube": ""
+      },
+      "en": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/en/products/merry.md",
+        "youTube": ""
+      },
+      "pl": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/pl/products/merry.md",
+        "youTube": ""
+      },
+      "de": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/de/products/merry.md",
+        "youTube": ""
+      },
+      "fr": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/fr/products/merry.md",
+        "youTube": ""
+      },
+      "it": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/it/products/merry.md",
+        "youTube": ""
+      },
+      "es": {
+        "name": "",
+        "description": "",
+        "health": "assets/data/md/es/products/merry.md",
         "youTube": ""
       }
     }
